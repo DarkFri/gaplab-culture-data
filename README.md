@@ -1,8 +1,10 @@
 # GapLab – Famosi online, vuoti dal vivo?
 
-Square Heritage 2026 · Culture Data Challenge – Datathon · Team GapLab – ITS Academy Steve Jobs
+Square Heritage 2026 · Culture Data Challenge – Datathon · Team GapLab (Francesco Infarinato, Domenico Milone – ITS Academy Steve Jobs)
 
 🥇 **Progetto vincitore** della Culture Data Challenge (Xenia Progetti, Polo XhiveLabs, novembre 2026).
+
+![Attestato di merito: 1° posto alla Culture Data Challenge – Datathon, Square Heritage 2026](img/attestato_culture_data_challenge_2026.jpg)
 
 Confronto tra l'attenzione online (visualizzazioni delle voci Wikipedia) e i visitatori reali dei luoghi della cultura regionali siciliani, 2016–2019, con un **indice di gap** per sito: quali siti ricevono molti meno visitatori di quanto il loro interesse online farebbe prevedere (sottoutilizzati) e quali molti di più (sotto pressione).
 

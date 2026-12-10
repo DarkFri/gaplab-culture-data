@@ -1,0 +1,68 @@
+sito_id,nome_pdf,comune,prov,classe,wiki_it,voce_comune,lat,lon,fonte_coord,km_dal_comune,in_sicilia
+megara_hyblaea,Area archeologica e Antiquarium di Megara Hyblaea,Augusta,SR,sottoutilizzato,Megara Iblea,Augusta (Italia),37.203817,15.181658,voce Wikipedia del sito,4.5,True
+palike,Area archeologica di Palikè,Mineo,CT,sottoutilizzato,Paliké,Mineo (Italia),37.331677,14.698109,voce Wikipedia del sito,7.3,True
+monte_adranone,Monte Adranone,Sambuca di Sicilia,AG,sottoutilizzato,Monte Adranone,Sambuca di Sicilia,37.684074,13.139629,voce Wikipedia del sito,4.8,True
+himera,Area archeologica e Antiquarium di Himera,Termini Imerese,PA,sottoutilizzato,Imera (città antica),Termini Imerese,37.968056,13.821667,voce Wikipedia del sito,10.8,True
+maredolce,Castello Maredolce,Palermo,PA,sottoutilizzato,Castello di Maredolce,Palermo,38.092331,13.387481,voce Wikipedia del sito,3.5,True
+castello_a_mare,Castello a Mare,Palermo,PA,sottoutilizzato,Castello a Mare (Palermo),Palermo,38.12194444,13.36694444,voce Wikipedia del sito,0.9,True
+halaesa,Area archeologica Halaesa arconidea,Tusa,ME,sottoutilizzato,Alesa Arconidea,Tusa,37.983333,14.233333,voce Wikipedia del sito,0.0,True
+kamarina,Museo archeologico di Camarina,Santa Croce Camerina,RG,sottoutilizzato,Kamarina,Santa Croce Camerina,36.872063,14.447679,Wikidata Q854843,8.4,True
+monte_kronio,Monte Kronio,Sciacca,AG,sottoutilizzato,Monte San Calogero (Sciacca),Sciacca,37.518927,13.113868,voce Wikipedia del sito,2.5,True
+cave_cusa,Cave di Cusa,Campobello di Mazara,TP,sottoutilizzato,Cave di Cusa,Campobello di Mazara,37.619444,12.7225,voce Wikipedia del sito,2.9,True
+solunto,Area archeologica e Antiquarium di Solunto,Santa Flavia,PA,sottoutilizzato,Solunto,Santa Flavia,38.092222,13.531389,voce Wikipedia del sito,1.0,True
+villino_florio,Villino Florio,Palermo,PA,sottoutilizzato,Villino Florio,Palermo,38.119611,13.343583,voce Wikipedia del sito,1.6,True
+monte_iato,Monte Jato e Case d'Alia,San Cipirello,PA,sottoutilizzato,Iaitas,San Cipirello,37.966667,13.2,voce Wikipedia del sito,3.9,True
+castello_eurialo,Area archeologica Castello Eurialo,Siracusa,SR,sottoutilizzato,Castello Eurialo,Siracusa,37.091181,15.222759,voce Wikipedia del sito,6.2,True
+miniera_trabia,Complesso Minerario Trabia Tallarita,Caltanissetta,CL,sottoutilizzato,Miniera Trabia Tallarita,Caltanissetta,37.299334,14.03559,Wikidata Q16578672,21.5,True
+cuba,Castello della Cuba,Palermo,PA,sottoutilizzato,Palazzo della Cuba,Palermo,38.107778,13.3425,voce Wikipedia del sito,1.9,True
+morgantina,Area archeologica di Morgantina,Aidone,EN,sottoutilizzato,Morgantina,Aidone,37.430833,14.479444,voce Wikipedia del sito,3.0,True
+eraclea_minoa,Area archeologica e Antiquarium,Cattolica Eraclea,AG,sottoutilizzato,Eraclea Minoa,Cattolica Eraclea,37.393953,13.280747,voce Wikipedia del sito,11.2,True
+tindari,Area archeologica e Antiquarium di Tindari,Patti,ME,sottoutilizzato,Tindari,Patti,38.145556,15.039722,voce Wikipedia del sito,6.6,True
+villa_patti,Villa Romana,Patti,ME,in linea,Villa di Patti,Patti,38.149167,14.971944,voce Wikipedia del sito,1.3,True
+museo_adrano,Museo di Adrano,Adrano,CT,in linea,Castello normanno (Adrano),Adrano,37.662446,14.831994,voce Wikipedia del sito,0.3,True
+castello_grifeo,Castello Grifeo,Partanna,TP,in linea,Castello Grifeo (Partanna),Partanna,37.72484,12.887162,voce Wikipedia del sito,0.5,True
+santa_venera_pozzo,Area archeologica di Santa Venera al Pozzo,Aci Catena,CT,in linea,Area archeologica di Santa Venera al Pozzo,Aci Catena,37.582569,15.153867,voce Wikipedia del sito,2.4,True
+cava_ispica,Area archeologica di Cava d'Ispica,Modica,RG,in linea,Cava d'Ispica,Modica,36.852339,14.83756,voce Wikipedia del sito,7.0,True
+zisa,Castello della Zisa,Palermo,PA,in linea,La Zisa,Palermo,38.116774,13.34106,voce Wikipedia del sito,1.8,True
+casina_cinese,Casina Cinese,Palermo,PA,in linea,Palazzina Cinese,Palermo,38.166552,13.330373,voce Wikipedia del sito,6.3,True
+isolabella,Museo naturalistico Isolabella e Villa Caronia,Giardini Naxos,ME,in linea,Isola Bella (Sicilia),Giardini Naxos,37.85027778,15.30083333,voce Wikipedia del sito,3.5,True
+palazzo_abatellis,Galleria regionale di Palazzo Abatellis,Palermo,PA,in linea,Palazzo Abatellis,Palermo,38.116667,13.371111,voce Wikipedia del sito,0.9,True
+museo_ibleo,Museo archeologico Ibleo,Ragusa,RG,in linea,Museo archeologico ibleo,Ragusa (Italia),36.923992,14.728685,voce Wikipedia del sito,0.2,True
+naxos,Museo archeologico e Area archeologica,Giardini Naxos,ME,in linea,Naxos (Sicilia),Giardini Naxos,37.823989,15.273976,voce Wikipedia del sito,1.2,True
+akrai,Area archeologica del Teatro Antico,Palazzolo Acreide,SR,in linea,Akrai,Palazzolo Acreide,37.058,14.895,voce Wikipedia del sito,0.8,True
+museo_messina,Museo regionale,Messina,ME,in linea,Museo regionale di Messina,Messina,38.217346,15.565041,voce Wikipedia del sito,2.8,True
+museo_satiro,Museo del Satiro - Chiesa di S. Egidio,Mazara del Vallo,TP,in linea,Satiro danzante,Mazara del Vallo,37.651944,12.588333,voce Wikipedia del sito,0.1,True
+museo_centuripe,Museo archeologico di Centuripe,Centuripe,EN,in linea,Museo archeologico regionale di Centuripe,Centuripe,37.62223,14.740754,voce Wikipedia del sito,0.2,True
+museo_gela,Museo archeologico e Aree archeologiche,Gela,CL,in linea,Museo archeologico regionale di Gela,Gela,37.06343628,14.25751109,voce Wikipedia del sito,0.8,True
+albergo_povere,Complesso Monumentale Albergo delle Povere,Palermo,PA,in linea,Albergo dei Poveri (Palermo),Palermo,38.109495,13.345915,voce Wikipedia del sito,1.5,True
+villa_tellaro,Area archeologica Villa del Tellaro,Noto,SR,in linea,Villa del Tellaro,Noto (Italia),36.835556,15.078611,voce Wikipedia del sito,5.3,True
+selinunte,Area archeologica di Selinunte,Castelvetrano,TP,in linea,Selinunte,Castelvetrano,37.583611,12.824722,voce Wikipedia del sito,11.0,True
+chiostro_monreale,Chiostro di S. Maria La Nuova - Duomo,Monreale,PA,in linea,Duomo di Monreale,Monreale,38.081858,13.292067,voce Wikipedia del sito,0.3,True
+san_giovanni_eremiti,Chiostro di S. Giovanni degli Eremiti,Palermo,PA,in linea,Chiesa di San Giovanni degli Eremiti,Palermo,38.109722,13.354722,voce Wikipedia del sito,0.9,True
+museo_aidone,Museo archeologico,Aidone,EN,in linea,Museo archeologico di Aidone,Aidone,37.413747,14.447569,voce Wikipedia del sito,0.4,True
+convento_croce,Convento della Croce,Scicli,RG,in linea,Complesso di Santa Maria della Croce,Scicli,36.789667,14.707662,voce Wikipedia del sito,0.5,True
+palazzo_bellomo,Galleria regionale di Palazzo Bellomo,Siracusa,SR,in linea,Museo di palazzo Bellomo,Siracusa,37.057613,15.294687,voce Wikipedia del sito,1.4,True
+castello_caccamo,Castello Medievale,Caccamo,PA,in linea,Castello di Caccamo,Caccamo,37.931976,13.660115,voce Wikipedia del sito,0.6,True
+casa_verga,Casa Verga,Catania,CT,in linea,Casa museo Giovanni Verga,Catania,37.501809,15.083813,voce Wikipedia del sito,0.3,True
+tonnara_favignana,Ex Stabilimento Florio,Favignana,TP,in linea,Tonnara di Favignana,Favignana (Italia),37.930348,12.32268,voce Wikipedia del sito,1.0,True
+museo_lentini,Museo archeologico,Lentini,SR,in linea,Museo archeologico regionale di Lentini,Lentini,37.288492,15.002153,voce Wikipedia del sito,0.6,True
+museo_paolo_orsi,"Museo archeologico ""Paolo Orsi""",Siracusa,SR,in linea,Museo archeologico regionale Paolo Orsi,Siracusa,37.076389,15.286389,voce Wikipedia del sito,0.8,True
+castello_maniace,Castello Maniace,Siracusa,SR,in linea,Castello Maniace,Siracusa,37.05305556,15.29555556,voce Wikipedia del sito,1.9,True
+palazzo_mirto,Museo di Palazzo Mirto,Palermo,PA,in linea,Palazzo Mirto,Palermo,38.116501,13.368149,voce Wikipedia del sito,0.6,True
+villa_casale,Area archeologica della Villa Romana del Casale,Piazza Armerina,EN,sotto pressione,Villa romana del Casale,Piazza Armerina,37.364723,14.334553,voce Wikipedia del sito,3.5,True
+museo_salinas,"Museo archeologico ""A. Salinas""",Palermo,PA,sotto pressione,Museo archeologico regionale Antonino Salinas,Palermo,38.1208,13.3605,voce Wikipedia del sito,0.6,True
+oratorio_bianchi,Oratorio dei Bianchi,Palermo,PA,sotto pressione,Oratorio dei Bianchi (Palermo),Palermo,38.115423,13.372059,voce Wikipedia del sito,0.9,True
+museo_pepoli,"Museo Conte ""Agostino Pepoli""",Trapani,TP,sotto pressione,Museo regionale Agostino Pepoli,Trapani,38.018611,12.542222,voce Wikipedia del sito,2.4,True
+segesta,Area archeologica di Segesta,Calatafimi,TP,sotto pressione,Segesta,Calatafimi,37.941433,12.83249,voce Wikipedia del sito,4.9,True
+palazzo_riso,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",Palermo,PA,sotto pressione,Palazzo Riso,Palermo,38.115658,13.361262,voce del comune (Wikipedia),0.0,True
+san_francesco_borgia,Chiesa Museo San Francesco Borgia,Catania,CT,sotto pressione,Chiesa di San Francesco Borgia,Catania,37.503944,15.084528,voce Wikipedia del sito,0.3,True
+museo_ceramica,Museo della Ceramica,Caltagirone,CT,sotto pressione,Museo della ceramica (Caltagirone),Caltagirone,37.23311,14.51672,voce Wikipedia del sito,0.0,True
+palazzo_aumale,Museo Palazzo D'Aumale,Terrasini,PA,sotto pressione,Museo regionale di Terrasini,Terrasini,38.15364,13.07982,voce Wikipedia del sito,0.5,True
+neapolis,Area archeologica della Neapolis e Orecchio di Dionisio,Siracusa,SR,sotto pressione,Parco archeologico della Neapolis,Siracusa,37.075,15.277778,voce Wikipedia del sito,1.1,True
+valle_templi,Parco archeologico della Valle dei Templi,Agrigento,AG,sotto pressione,Valle dei Templi,Agrigento,37.290807,13.584432,voce Wikipedia del sito,2.6,True
+teatro_romano_catania,Teatro romano e Odeon,Catania,CT,sotto pressione,Teatro greco-romano di Catania,Catania,37.502778,15.083611,voce Wikipedia del sito,0.3,True
+museo_enna,Museo archeologico di Palazzo Varisano,Enna,EN,sotto pressione,Museo archeologico regionale di Enna,Enna,37.566519,14.282956,voce Wikipedia del sito,1.4,True
+museo_agrigento,Museo archeologico,Agrigento,AG,sotto pressione,Museo archeologico regionale di Agrigento,Agrigento,37.296944,13.589167,voce Wikipedia del sito,2.1,True
+museo_lilibeo,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",Marsala,TP,sotto pressione,Museo archeologico Baglio Anselmi,Marsala (Italia),37.8014,12.4267,voce Wikipedia del sito,0.8,True
+museo_eoliano,"Museo archeologico eoliano ""Bernabo' Brea""",Lipari,ME,sotto pressione,Museo archeologico regionale eoliano,Lipari (comune),38.466995,14.957055,voce Wikipedia del sito,0.1,True
+teatro_taormina,Teatro antico,Taormina,ME,sotto pressione,Teatro antico di Taormina,Taormina,37.852453,15.292124,voce Wikipedia del sito,0.6,True

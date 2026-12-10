@@ -1,0 +1,20 @@
+sito_id,nome,fattore,visitatori_medi,attrattore_vicino,attrattore_nome,attrattore_visitatori,km,entro_soglia
+megara_hyblaea,"Megara Hyblaea, Augusta",0.0344,1431,neapolis,"Neapolis, Siracusa",648538,16.7,True
+palike,"Palikè, Mineo",0.0861,682,villa_casale,Villa Romana del Casale,337370,32.3,False
+monte_adranone,"Monte Adranone, Sambuca",0.0962,758,segesta,Segesta,309220,39.3,False
+himera,"Himera, Termini Imerese",0.1099,4917,valle_templi,"Valle dei Templi, Agrigento",845347,78.2,False
+maredolce,"Castello di Maredolce, Palermo",0.1107,2645,segesta,Segesta,309220,51.4,False
+castello_a_mare,"Castello a Mare, Palermo",0.1415,3151,segesta,Segesta,309220,50.9,False
+halaesa,"Halaesa, Tusa",0.2249,2896,villa_casale,Villa Romana del Casale,337370,69.4,False
+kamarina,Museo di Camarina,0.2266,6812,villa_casale,Villa Romana del Casale,337370,55.7,False
+monte_kronio,"Monte Kronio, Sciacca",0.2745,5083,valle_templi,"Valle dei Templi, Agrigento",845347,48.7,False
+cave_cusa,"Cave di Cusa, Campobello",0.2797,5005,segesta,Segesta,309220,37.1,False
+solunto,"Solunto, Santa Flavia",0.3266,13364,segesta,Segesta,309220,63.5,False
+villino_florio,"Villino Florio, Palermo",0.3436,10756,segesta,Segesta,309220,49.0,False
+monte_iato,Monte Jato e Case d'Alia,0.3477,3838,segesta,Segesta,309220,32.3,False
+castello_eurialo,"Castello Eurialo, Siracusa",0.3528,6031,neapolis,"Neapolis, Siracusa",648538,5.2,True
+miniera_trabia,Miniera Trabia Tallarita,0.3655,1687,villa_casale,Villa Romana del Casale,337370,27.4,True
+cuba,Castello della Cuba,0.3742,12076,segesta,Segesta,309220,48.4,False
+morgantina,Morgantina,0.4225,16685,villa_casale,Villa Romana del Casale,337370,14.8,True
+eraclea_minoa,Eraclea Minoa,0.4638,17293,valle_templi,"Valle dei Templi, Agrigento",845347,29.2,True
+tindari,Area archeologica e Antiquarium di Tindari,0.4858,40649,teatro_taormina,"Teatro antico, Taormina",835358,39.4,False

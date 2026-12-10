@@ -1,0 +1,1227 @@
+{
+ "wikipedia": {
+  "Megara Iblea": {
+   "lat": 37.203817,
+   "lon": 15.181658,
+   "wikidata": "Q1457477",
+   "valida": true
+  },
+  "Paliké": {
+   "lat": 37.331677,
+   "lon": 14.698109,
+   "wikidata": "Q3891772",
+   "valida": true
+  },
+  "Monte Adranone": {
+   "lat": 37.684074,
+   "lon": 13.139629,
+   "wikidata": "Q3861168",
+   "valida": true
+  },
+  "Castello a Mare (Palermo)": {
+   "lat": 38.12194444,
+   "lon": 13.36694444,
+   "wikidata": "Q1048829",
+   "valida": true
+  },
+  "Castello di Maredolce": {
+   "lat": 38.092331,
+   "lon": 13.387481,
+   "wikidata": "Q1894505",
+   "valida": true
+  },
+  "Imera (città antica)": {
+   "lat": 37.968056,
+   "lon": 13.821667,
+   "wikidata": "Q1111219",
+   "valida": true
+  },
+  "Alesa Arconidea": {
+   "lat": 37.983333,
+   "lon": 14.233333,
+   "wikidata": "Q1434186",
+   "valida": true
+  },
+  "Kamarina": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q854843",
+   "valida": true
+  },
+  "Monte San Calogero (Sciacca)": {
+   "lat": 37.518927,
+   "lon": 13.113868,
+   "wikidata": "Q3861951",
+   "valida": true
+  },
+  "Cave di Cusa": {
+   "lat": 37.619444,
+   "lon": 12.7225,
+   "wikidata": "Q3663959",
+   "valida": true
+  },
+  "Solunto": {
+   "lat": 38.092222,
+   "lon": 13.531389,
+   "wikidata": "Q631432",
+   "valida": true
+  },
+  "Villino Florio": {
+   "lat": 38.119611,
+   "lon": 13.343583,
+   "wikidata": "Q4012961",
+   "valida": true
+  },
+  "Iaitas": {
+   "lat": 37.966667,
+   "lon": 13.2,
+   "wikidata": "Q1655395",
+   "valida": true
+  },
+  "Castello Eurialo": {
+   "lat": 37.091181,
+   "lon": 15.222759,
+   "wikidata": "Q538394",
+   "valida": true
+  },
+  "Miniera Trabia Tallarita": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q16578672",
+   "valida": true
+  },
+  "Palazzo della Cuba": {
+   "lat": 38.107778,
+   "lon": 13.3425,
+   "wikidata": "Q532823",
+   "valida": true
+  },
+  "Morgantina": {
+   "lat": 37.430833,
+   "lon": 14.479444,
+   "wikidata": "Q1947692",
+   "valida": true
+  },
+  "Eraclea Minoa": {
+   "lat": 37.393953,
+   "lon": 13.280747,
+   "wikidata": "Q1502156",
+   "valida": true
+  },
+  "Tindari": {
+   "lat": 38.145556,
+   "lon": 15.039722,
+   "wikidata": "Q671481",
+   "valida": true
+  },
+  "Villa di Patti": {
+   "lat": 38.149167,
+   "lon": 14.971944,
+   "wikidata": "Q2236915",
+   "valida": true
+  },
+  "Area archeologica di Santa Venera al Pozzo": {
+   "lat": 37.582569,
+   "lon": 15.153867,
+   "wikidata": "Q3621980",
+   "valida": true
+  },
+  "Castello normanno (Adrano)": {
+   "lat": 37.662446,
+   "lon": 14.831994,
+   "wikidata": "Q3662342",
+   "valida": true
+  },
+  "Castello Grifeo (Partanna)": {
+   "lat": 37.72484,
+   "lon": 12.887162,
+   "wikidata": "Q3662326",
+   "valida": true
+  },
+  "Cava d'Ispica": {
+   "lat": 36.852339,
+   "lon": 14.83756,
+   "wikidata": "Q1051673",
+   "valida": true
+  },
+  "La Zisa": {
+   "lat": 38.116774,
+   "lon": 13.34106,
+   "wikidata": "Q1000054",
+   "valida": true
+  },
+  "Palazzina Cinese": {
+   "lat": 38.166552,
+   "lon": 13.330373,
+   "wikidata": "Q2047508",
+   "valida": true
+  },
+  "Isola Bella (Sicilia)": {
+   "lat": 37.85027778,
+   "lon": 15.30083333,
+   "wikidata": "Q642924",
+   "valida": true
+  },
+  "Palazzo Abatellis": {
+   "lat": 38.116667,
+   "lon": 13.371111,
+   "wikidata": "Q1255652",
+   "valida": true
+  },
+  "Museo archeologico ibleo": {
+   "lat": 36.923992,
+   "lon": 14.728685,
+   "wikidata": "Q3867698",
+   "valida": true
+  },
+  "Naxos (Sicilia)": {
+   "lat": 37.823989,
+   "lon": 15.273976,
+   "wikidata": "Q1233293",
+   "valida": true
+  },
+  "Akrai": {
+   "lat": 37.058,
+   "lon": 14.895,
+   "wikidata": "Q3607385",
+   "valida": true
+  },
+  "Museo regionale di Messina": {
+   "lat": 38.217346,
+   "lon": 15.565041,
+   "wikidata": "Q1526140",
+   "valida": true
+  },
+  "Satiro danzante": {
+   "lat": 37.651944,
+   "lon": 12.588333,
+   "wikidata": "Q2543426",
+   "valida": true
+  },
+  "Museo archeologico regionale di Centuripe": {
+   "lat": 37.62223,
+   "lon": 14.740754,
+   "wikidata": "Q3867758",
+   "valida": true
+  },
+  "Museo archeologico regionale di Gela": {
+   "lat": 37.06343628,
+   "lon": 14.25751109,
+   "wikidata": "Q3867734",
+   "valida": true
+  },
+  "Albergo dei Poveri (Palermo)": {
+   "lat": 38.109495,
+   "lon": 13.345915,
+   "wikidata": "Q3607965",
+   "valida": true
+  },
+  "Villa del Tellaro": {
+   "lat": 36.835556,
+   "lon": 15.078611,
+   "wikidata": "Q499234",
+   "valida": true
+  },
+  "Selinunte": {
+   "lat": 37.583611,
+   "lon": 12.824722,
+   "wikidata": "Q952173",
+   "valida": true
+  },
+  "Duomo di Monreale": {
+   "lat": 38.081858,
+   "lon": 13.292067,
+   "wikidata": "Q1303856",
+   "valida": true
+  },
+  "Chiesa di San Giovanni degli Eremiti": {
+   "lat": 38.109722,
+   "lon": 13.354722,
+   "wikidata": "Q745359",
+   "valida": true
+  },
+  "Museo archeologico di Aidone": {
+   "lat": 37.413747,
+   "lon": 14.447569,
+   "wikidata": "Q3867682",
+   "valida": true
+  },
+  "Complesso di Santa Maria della Croce": {
+   "lat": 36.789667,
+   "lon": 14.707662,
+   "wikidata": "Q26214350",
+   "valida": true
+  },
+  "Museo di palazzo Bellomo": {
+   "lat": 37.057613,
+   "lon": 15.294687,
+   "wikidata": "Q3868176",
+   "valida": true
+  },
+  "Casa museo Giovanni Verga": {
+   "lat": 37.501809,
+   "lon": 15.083813,
+   "wikidata": "Q1046411",
+   "valida": true
+  },
+  "Castello di Caccamo": {
+   "lat": 37.931976,
+   "lon": 13.660115,
+   "wikidata": "Q19923565",
+   "valida": true
+  },
+  "Museo archeologico regionale di Lentini": {
+   "lat": 37.288492,
+   "lon": 15.002153,
+   "wikidata": "Q42706359",
+   "valida": true
+  },
+  "Museo archeologico regionale Paolo Orsi": {
+   "lat": 37.076389,
+   "lon": 15.286389,
+   "wikidata": "Q1954223",
+   "valida": true
+  },
+  "Castello Maniace": {
+   "lat": 37.05305556,
+   "lon": 15.29555556,
+   "wikidata": "Q587949",
+   "valida": true
+  },
+  "Palazzo Mirto": {
+   "lat": 38.116501,
+   "lon": 13.368149,
+   "wikidata": "Q3890489",
+   "valida": true
+  },
+  "Tonnara di Favignana": {
+   "lat": 37.930348,
+   "lon": 12.32268,
+   "wikidata": "Q3993149",
+   "valida": true
+  },
+  "Villa romana del Casale": {
+   "lat": 37.364723,
+   "lon": 14.334553,
+   "wikidata": "Q505617",
+   "valida": true
+  },
+  "Museo archeologico regionale Antonino Salinas": {
+   "lat": 38.1208,
+   "lon": 13.3605,
+   "wikidata": "Q1954237",
+   "valida": true
+  },
+  "Oratorio dei Bianchi (Palermo)": {
+   "lat": 38.115423,
+   "lon": 13.372059,
+   "wikidata": "Q2028335",
+   "valida": true
+  },
+  "Museo regionale Agostino Pepoli": {
+   "lat": 38.018611,
+   "lon": 12.542222,
+   "wikidata": "Q1802376",
+   "valida": true
+  },
+  "Segesta": {
+   "lat": 37.941433,
+   "lon": 12.83249,
+   "wikidata": "Q692847",
+   "valida": true
+  },
+  "Palazzo Riso": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q50296172",
+   "valida": true
+  },
+  "Chiesa di San Francesco Borgia": {
+   "lat": 37.503944,
+   "lon": 15.084528,
+   "wikidata": "Q3670105",
+   "valida": true
+  },
+  "Museo della ceramica (Caltagirone)": {
+   "lat": 37.23311,
+   "lon": 14.51672,
+   "wikidata": "Q3868069",
+   "valida": true
+  },
+  "Museo regionale di Terrasini": {
+   "lat": 38.15364,
+   "lon": 13.07982,
+   "wikidata": "Q24940907",
+   "valida": true
+  },
+  "Parco archeologico della Neapolis": {
+   "lat": 37.075,
+   "lon": 15.277778,
+   "wikidata": "Q2052044",
+   "valida": true
+  },
+  "Valle dei Templi": {
+   "lat": 37.290807,
+   "lon": 13.584432,
+   "wikidata": "Q636774",
+   "valida": true
+  },
+  "Teatro greco-romano di Catania": {
+   "lat": 37.502778,
+   "lon": 15.083611,
+   "wikidata": "Q600690",
+   "valida": true
+  },
+  "Museo archeologico regionale di Enna": {
+   "lat": 37.566519,
+   "lon": 14.282956,
+   "wikidata": "Q3867733",
+   "valida": true
+  },
+  "Museo archeologico regionale di Agrigento": {
+   "lat": 37.296944,
+   "lon": 13.589167,
+   "wikidata": "Q1954221",
+   "valida": true
+  },
+  "Museo archeologico Baglio Anselmi": {
+   "lat": 37.8014,
+   "lon": 12.4267,
+   "wikidata": "Q3329415",
+   "valida": true
+  },
+  "Museo archeologico regionale eoliano": {
+   "lat": 38.466995,
+   "lon": 14.957055,
+   "wikidata": "Q1380173",
+   "valida": true
+  },
+  "Teatro antico di Taormina": {
+   "lat": 37.852453,
+   "lon": 15.292124,
+   "wikidata": "Q747484",
+   "valida": true
+  },
+  "Augusta": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q609512",
+   "valida": false
+  },
+  "Augusta (Italia)": {
+   "lat": 37.230278,
+   "lon": 15.219444,
+   "wikidata": "Q194005",
+   "valida": true
+  },
+  "Augusta (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Mineo": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q434416",
+   "valida": false
+  },
+  "Mineo (Italia)": {
+   "lat": 37.266358,
+   "lon": 14.691061,
+   "wikidata": "Q478457",
+   "valida": true
+  },
+  "Mineo (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Sambuca di Sicilia": {
+   "lat": 37.647778,
+   "lon": 13.111111,
+   "wikidata": "Q432659",
+   "valida": true
+  },
+  "Sambuca di Sicilia (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Sambuca di Sicilia (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Palermo": {
+   "lat": 38.115658,
+   "lon": 13.361262,
+   "wikidata": "Q2656",
+   "valida": true
+  },
+  "Palermo (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Palermo (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Termini Imerese": {
+   "lat": 37.983333,
+   "lon": 13.7,
+   "wikidata": "Q490851",
+   "valida": true
+  },
+  "Termini Imerese (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Termini Imerese (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Tusa": {
+   "lat": 37.983333,
+   "lon": 14.233333,
+   "wikidata": "Q493486",
+   "valida": true
+  },
+  "Tusa (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Tusa (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Santa Croce Camerina": {
+   "lat": 36.827222,
+   "lon": 14.523889,
+   "wikidata": "Q34117",
+   "valida": true
+  },
+  "Santa Croce Camerina (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Santa Croce Camerina (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Sciacca": {
+   "lat": 37.509167,
+   "lon": 13.088889,
+   "wikidata": "Q432681",
+   "valida": true
+  },
+  "Sciacca (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Sciacca (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Campobello di Mazara": {
+   "lat": 37.633333,
+   "lon": 12.75,
+   "wikidata": "Q481613",
+   "valida": true
+  },
+  "Campobello di Mazara (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Campobello di Mazara (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Santa Flavia": {
+   "lat": 38.083333,
+   "lon": 13.533333,
+   "wikidata": "Q490801",
+   "valida": true
+  },
+  "Santa Flavia (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Santa Flavia (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "San Cipirello": {
+   "lat": 37.93608,
+   "lon": 13.177808,
+   "wikidata": "Q4982",
+   "valida": true
+  },
+  "San Cipirello (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "San Cipirello (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Siracusa": {
+   "lat": 37.069167,
+   "lon": 15.2875,
+   "wikidata": "Q13670",
+   "valida": true
+  },
+  "Siracusa (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Siracusa (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Caltanissetta": {
+   "lat": 37.491472,
+   "lon": 14.062444,
+   "wikidata": "Q13680",
+   "valida": true
+  },
+  "Caltanissetta (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Caltanissetta (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Aidone": {
+   "lat": 37.416667,
+   "lon": 14.45,
+   "wikidata": "Q56196",
+   "valida": true
+  },
+  "Aidone (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Aidone (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Cattolica Eraclea": {
+   "lat": 37.441944,
+   "lon": 13.392778,
+   "wikidata": "Q332922",
+   "valida": true
+  },
+  "Cattolica Eraclea (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Cattolica Eraclea (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Patti": {
+   "lat": 38.1389,
+   "lon": 14.96481,
+   "wikidata": "Q489948",
+   "valida": true
+  },
+  "Patti (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Patti (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Aci Catena": {
+   "lat": 37.601667,
+   "lon": 15.141944,
+   "wikidata": "Q341299",
+   "valida": true
+  },
+  "Aci Catena (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Aci Catena (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Adrano": {
+   "lat": 37.6625,
+   "lon": 14.835556,
+   "wikidata": "Q366574",
+   "valida": true
+  },
+  "Adrano (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Adrano (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Partanna": {
+   "lat": 37.728889,
+   "lon": 12.889444,
+   "wikidata": "Q481775",
+   "valida": true
+  },
+  "Partanna (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Partanna (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Modica": {
+   "lat": 36.867222,
+   "lon": 14.761389,
+   "wikidata": "Q34102",
+   "valida": true
+  },
+  "Modica (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Modica (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Giardini Naxos": {
+   "lat": 37.833333,
+   "lon": 15.266667,
+   "wikidata": "Q490422",
+   "valida": true
+  },
+  "Giardini Naxos (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Giardini Naxos (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Ragusa": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q955505",
+   "valida": false
+  },
+  "Ragusa (Italia)": {
+   "lat": 36.925,
+   "lon": 14.730556,
+   "wikidata": "Q13674",
+   "valida": true
+  },
+  "Ragusa (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Palazzolo Acreide": {
+   "lat": 37.061667,
+   "lon": 14.902778,
+   "wikidata": "Q489260",
+   "valida": true
+  },
+  "Palazzolo Acreide (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Palazzolo Acreide (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Messina": {
+   "lat": 38.193611,
+   "lon": 15.554167,
+   "wikidata": "Q13666",
+   "valida": true
+  },
+  "Messina (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Messina (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Mazara del Vallo": {
+   "lat": 37.651661,
+   "lon": 12.58751,
+   "wikidata": "Q481730",
+   "valida": true
+  },
+  "Mazara del Vallo (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Mazara del Vallo (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Centuripe": {
+   "lat": 37.623276,
+   "lon": 14.739489,
+   "wikidata": "Q56202",
+   "valida": true
+  },
+  "Centuripe (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Centuripe (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Gela": {
+   "lat": 37.066667,
+   "lon": 14.25,
+   "wikidata": "Q39971",
+   "valida": true
+  },
+  "Gela (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Gela (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Noto": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q250057",
+   "valida": false
+  },
+  "Noto (Italia)": {
+   "lat": 36.883333,
+   "lon": 15.083333,
+   "wikidata": "Q487174",
+   "valida": true
+  },
+  "Noto (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Castelvetrano": {
+   "lat": 37.678611,
+   "lon": 12.791667,
+   "wikidata": "Q481674",
+   "valida": true
+  },
+  "Castelvetrano (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Castelvetrano (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Monreale": {
+   "lat": 38.081667,
+   "lon": 13.288889,
+   "wikidata": "Q207448",
+   "valida": true
+  },
+  "Monreale (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Monreale (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Scicli": {
+   "lat": 36.791378,
+   "lon": 14.702486,
+   "wikidata": "Q34123",
+   "valida": true
+  },
+  "Scicli (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Scicli (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Catania": {
+   "lat": 37.502669,
+   "lon": 15.087269,
+   "wikidata": "Q1903",
+   "valida": true
+  },
+  "Catania (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Catania (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Caccamo": {
+   "lat": 37.933333,
+   "lon": 13.666667,
+   "wikidata": "Q490974",
+   "valida": true
+  },
+  "Caccamo (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Caccamo (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Lentini": {
+   "lat": 37.283333,
+   "lon": 15,
+   "wikidata": "Q488240",
+   "valida": true
+  },
+  "Lentini (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Lentini (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Favignana": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q398915",
+   "valida": false
+  },
+  "Favignana (Italia)": {
+   "lat": 37.933333,
+   "lon": 12.333333,
+   "wikidata": "Q216799",
+   "valida": true
+  },
+  "Favignana (comune)": {
+   "lat": 37.933333,
+   "lon": 12.333333,
+   "wikidata": "Q216799",
+   "valida": true
+  },
+  "Piazza Armerina": {
+   "lat": 37.383333,
+   "lon": 14.366667,
+   "wikidata": "Q56208",
+   "valida": true
+  },
+  "Piazza Armerina (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Piazza Armerina (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Trapani": {
+   "lat": 38.0175,
+   "lon": 12.515,
+   "wikidata": "Q13664",
+   "valida": true
+  },
+  "Trapani (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Trapani (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Calatafimi": {
+   "lat": 37.9,
+   "lon": 12.85,
+   "wikidata": "Q481594",
+   "valida": true
+  },
+  "Calatafimi (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Calatafimi (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Caltagirone": {
+   "lat": 37.233333,
+   "lon": 14.516667,
+   "wikidata": "Q478258",
+   "valida": true
+  },
+  "Caltagirone (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Caltagirone (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Terrasini": {
+   "lat": 38.15,
+   "lon": 13.083333,
+   "wikidata": "Q490913",
+   "valida": true
+  },
+  "Terrasini (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Terrasini (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Agrigento": {
+   "lat": 37.3125,
+   "lon": 13.575,
+   "wikidata": "Q13678",
+   "valida": true
+  },
+  "Agrigento (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Agrigento (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Enna": {
+   "lat": 37.566667,
+   "lon": 14.266667,
+   "wikidata": "Q13687",
+   "valida": true
+  },
+  "Enna (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Enna (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Marsala": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q359249",
+   "valida": false
+  },
+  "Marsala (Italia)": {
+   "lat": 37.798056,
+   "lon": 12.434167,
+   "wikidata": "Q481514",
+   "valida": true
+  },
+  "Marsala (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Lipari": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q396163",
+   "valida": false
+  },
+  "Lipari (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": "Q396163",
+   "valida": false
+  },
+  "Lipari (comune)": {
+   "lat": 38.467281,
+   "lon": 14.955442,
+   "wikidata": "Q496389",
+   "valida": true
+  },
+  "Taormina": {
+   "lat": 37.85179,
+   "lon": 15.28565,
+   "wikidata": "Q199952",
+   "valida": true
+  },
+  "Taormina (Italia)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  },
+  "Taormina (comune)": {
+   "lat": null,
+   "lon": null,
+   "wikidata": null,
+   "valida": false
+  }
+ },
+ "wikidata": {
+  "Q854843": {
+   "lat": 36.872063,
+   "lon": 14.447679
+  },
+  "Q16578672": {
+   "lat": 37.299334,
+   "lon": 14.03559
+  },
+  "Q50296172": null
+ }
+}

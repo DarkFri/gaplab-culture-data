@@ -1,0 +1,611 @@
+pdf,anno,prov_blocco,comune,sito,paganti,gratuiti,totale,c1_ok
+FRUIZIONE_2015_2016.pdf,2015,1,Agrigento,Museo archeologico,14817.0,20467.0,35284.0,True
+FRUIZIONE_2015_2016.pdf,2016,1,Agrigento,Museo archeologico,17389.0,28197.0,45586.0,True
+FRUIZIONE_2015_2016.pdf,2015,1,Agrigento,Parco archeologico della Valle dei Templi,419185.0,146996.0,566181.0,True
+FRUIZIONE_2015_2016.pdf,2016,1,Agrigento,Parco archeologico della Valle dei Templi,473355.0,181183.0,654538.0,True
+FRUIZIONE_2015_2016.pdf,2015,1,Agrigento,Monte Kronio,142.0,63.0,205.0,True
+FRUIZIONE_2015_2016.pdf,2016,1,Agrigento,Monte Kronio,669.0,112.0,781.0,True
+FRUIZIONE_2015_2016.pdf,2015,1,Agrigento,Palazzo Panitteri,86.0,75.0,161.0,True
+FRUIZIONE_2015_2016.pdf,2016,1,Agrigento,Palazzo Panitteri,558.0,2240.0,2798.0,True
+FRUIZIONE_2015_2016.pdf,2015,1,Agrigento,Monte Adranone,102.0,31.0,133.0,True
+FRUIZIONE_2015_2016.pdf,2016,1,Agrigento,Monte Adranone,307.0,317.0,624.0,True
+FRUIZIONE_2015_2016.pdf,2015,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",12349.0,28019.0,40368.0,True
+FRUIZIONE_2015_2016.pdf,2016,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",15436.0,28281.0,43717.0,True
+FRUIZIONE_2015_2016.pdf,2015,1,Cattolica Eraclea,Area archeologica e Antiquarium di Eraclea Minoa,13624.0,6278.0,19902.0,True
+FRUIZIONE_2015_2016.pdf,2016,1,Cattolica Eraclea,Area archeologica e Antiquarium di Eraclea Minoa,15191.0,5628.0,20819.0,True
+FRUIZIONE_2015_2016.pdf,2015,2,Caltanissetta,Complesso Minerario Trabia Tallarita,516.0,1060.0,1576.0,True
+FRUIZIONE_2015_2016.pdf,2016,2,Caltanissetta,Complesso Minerario Trabia Tallarita,495.0,914.0,1409.0,True
+FRUIZIONE_2015_2016.pdf,2015,2,Caltanissetta,Museo archeologico,414.0,1798.0,2212.0,True
+FRUIZIONE_2015_2016.pdf,2016,2,Caltanissetta,Museo archeologico,341.0,1907.0,2248.0,True
+FRUIZIONE_2015_2016.pdf,2015,2,Gela,Museo archeologico e aree archeologiche,1757.0,4050.0,5807.0,True
+FRUIZIONE_2015_2016.pdf,2016,2,Gela,Museo archeologico e aree archeologiche,2141.0,4346.0,6487.0,True
+FRUIZIONE_2015_2016.pdf,2015,2,Marianopoli,Museo archeologico,,943.0,943.0,True
+FRUIZIONE_2015_2016.pdf,2016,2,Marianopoli,Museo archeologico,,713.0,713.0,True
+FRUIZIONE_2015_2016.pdf,2015,3,Caltagirone,Museo della Ceramica,5567.0,9816.0,15383.0,True
+FRUIZIONE_2015_2016.pdf,2016,3,Caltagirone,Museo della Ceramica,7086.0,9236.0,16322.0,True
+FRUIZIONE_2015_2016.pdf,2015,3,Catania,Casa Verga,1196.0,7649.0,8845.0,True
+FRUIZIONE_2015_2016.pdf,2016,3,Catania,Casa Verga,1883.0,8113.0,9996.0,True
+FRUIZIONE_2015_2016.pdf,2015,3,Catania,Teatro romano e Odeon,27030.0,17975.0,45005.0,True
+FRUIZIONE_2015_2016.pdf,2016,3,Catania,Teatro romano e Odeon,41127.0,32422.0,73549.0,True
+FRUIZIONE_2015_2016.pdf,2015,3,Catania,Museo di Adrano,479.0,1947.0,2426.0,True
+FRUIZIONE_2015_2016.pdf,2016,3,Catania,Museo di Adrano,1184.0,1457.0,2641.0,True
+FRUIZIONE_2015_2016.pdf,2015,3,Catania,Chiesa S.Francesco Borgia,,11420.0,11420.0,True
+FRUIZIONE_2015_2016.pdf,2016,3,Catania,Chiesa S.Francesco Borgia,1104.0,7020.0,8124.0,True
+FRUIZIONE_2015_2016.pdf,2015,3,Mineo,Area archeologica di Palikè,,1198.0,1198.0,True
+FRUIZIONE_2015_2016.pdf,2016,3,Mineo,Area archeologica di Palikè,,685.0,685.0,True
+FRUIZIONE_2015_2016.pdf,2015,3,Acicatena,Area archeologica di Santa Venera al Pozzo,,,0.0,True
+FRUIZIONE_2015_2016.pdf,2016,3,Acicatena,Area archeologica di Santa Venera al Pozzo,,1900.0,1900.0,True
+FRUIZIONE_2015_2016.pdf,2015,4,Enna,Museo archeologico di Centuripe,,3827.0,3827.0,True
+FRUIZIONE_2015_2016.pdf,2016,4,Enna,Museo archeologico di Centuripe,,2592.0,2592.0,True
+FRUIZIONE_2015_2016.pdf,2015,4,Aidone,Museo archeologico,7907.0,15449.0,23356.0,True
+FRUIZIONE_2015_2016.pdf,2016,4,Aidone,Museo archeologico,8822.0,15730.0,24552.0,True
+FRUIZIONE_2015_2016.pdf,2015,4,Aidone,Area archeologica di Morgantina,7206.0,12054.0,19260.0,True
+FRUIZIONE_2015_2016.pdf,2016,4,Aidone,Area archeologica di Morgantina,7623.0,14257.0,21880.0,True
+FRUIZIONE_2015_2016.pdf,2015,4,Enna,Museo archeologico di Palazzo Varisano,,6173.0,6173.0,True
+FRUIZIONE_2015_2016.pdf,2016,4,Enna,Museo archeologico di Palazzo Varisano,,10040.0,10040.0,True
+FRUIZIONE_2015_2016.pdf,2015,4,Piazza Armerina,Area archeologica della Villa romana del Casale,242088.0,70807.0,312895.0,True
+FRUIZIONE_2015_2016.pdf,2016,4,Piazza Armerina,Area archeologica della Villa romana del Casale,256312.0,83192.0,339504.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Lipari,"Museo archeologico eoliano ""Bernabò Brea""",23865.0,8356.0,32221.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Lipari,"Museo archeologico eoliano ""Bernabò Brea""",24439.0,10022.0,34461.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Messina,Museo regionale,6454.0,11996.0,18450.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Messina,Museo regionale,7072.0,12180.0,19252.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Patti,Villa romana,1802.0,4097.0,5899.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Patti,Villa romana,1083.0,4695.0,5778.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Patti,Area archeologica e Antiquarium di Tindari,32361.0,16214.0,48575.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Patti,Area archeologica e Antiquarium di Tindari,27165.0,17543.0,44708.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Giardini Naxos,Parco archeologico e Area archeologica,15034.0,6940.0,21974.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Giardini Naxos,Parco archeologico e Area archeologica,13371.0,8119.0,21490.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Taormina,Teatro antico,540861.0,146288.0,687149.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Taormina,Teatro antico,588307.0,160276.0,748583.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Taormina,Museo naturalistico regionale dell'Isolabella e di Villa Caronia,26870.0,10798.0,37668.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Taormina,Museo naturalistico regionale dell'Isolabella e di Villa Caronia,39285.0,15313.0,54598.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Mistretta,Museo tradizioni silvo pastorali,,1566.0,1566.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Mistretta,Museo tradizioni silvo pastorali,,1640.0,1640.0,True
+FRUIZIONE_2015_2016.pdf,2015,5,Tusa,Area archeologica Halaesa arconidea,,3459.0,3459.0,True
+FRUIZIONE_2015_2016.pdf,2016,5,Tusa,Area archeologica Halaesa arconidea,,2693.0,2693.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,128923.0,43460.0,172383.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,134693.0,51538.0,186231.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Castello della Cuba,5576.0,7156.0,12732.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Castello della Cuba,5977.0,6863.0,12840.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Castello della Zisa,24308.0,18166.0,42474.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Castello della Zisa,24587.0,23132.0,47719.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Chiostro di S. Giovanni degli Eremiti,36578.0,22166.0,58744.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Chiostro di S. Giovanni degli Eremiti,39800.0,27639.0,67439.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Galleria regionale di Palazzo Abatellis,15871.0,32858.0,48729.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Galleria regionale di Palazzo Abatellis,15344.0,36304.0,51648.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,"Museo archeologico ""A. Salinas""",,40715.0,40715.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,"Museo archeologico ""A. Salinas""",,60931.0,60931.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Casina Cinese,,0.0,0.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Casina Cinese,,31652.0,31652.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Museo di Palazzo Mirto,13897.0,13493.0,27390.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Museo di Palazzo Mirto,14912.0,15227.0,30139.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",2803.0,22321.0,25124.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",6262.0,19158.0,25420.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Sancipirello,Area Archeologica Monte Jato e Case d'Alia,,4308.0,4308.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Sancipirello,Area Archeologica Monte Jato e Case d'Alia,,2497.0,2497.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Albero dei poveri,,10716.0,10716.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Albero dei poveri,,6003.0,6003.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Caccamo,Castello Medievale,14107.0,12175.0,26282.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Caccamo,Castello Medievale,16278.0,14250.0,30528.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Palermo,Castello a mare,257.0,337.0,594.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Palermo,Castello a mare,374.0,731.0,1105.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,6701.0,4667.0,11368.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,7141.0,4377.0,11518.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1004.0,2262.0,3266.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1641.0,2852.0,4493.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Terrasini,Museo di storia naturale e mostra permanente del carretto siciliano,1412.0,6452.0,7864.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Terrasini,Museo di storia naturale e mostra permanente del carretto siciliano,1598.0,6493.0,8091.0,True
+FRUIZIONE_2015_2016.pdf,2015,6,Polizzi Generosa,Museo Civico,242.0,594.0,836.0,True
+FRUIZIONE_2015_2016.pdf,2016,6,Polizzi Generosa,Museo Civico,385.0,1699.0,2084.0,True
+FRUIZIONE_2015_2016.pdf,2015,7,Modica,Area archeologica di Cava d'Ispica,8376.0,4396.0,12772.0,True
+FRUIZIONE_2015_2016.pdf,2016,7,Modica,Area archeologica di Cava d'Ispica,9111.0,4810.0,13921.0,True
+FRUIZIONE_2015_2016.pdf,2015,7,Ispica,Area archeologica Parco Forza,2590.0,1393.0,3983.0,True
+FRUIZIONE_2015_2016.pdf,2016,7,Ispica,Area archeologica Parco Forza,3126.0,3451.0,6577.0,True
+FRUIZIONE_2015_2016.pdf,2015,7,Ragusa,Museo archeologico Ibleo,,3020.0,3020.0,True
+FRUIZIONE_2015_2016.pdf,2016,7,Ragusa,Museo archeologico Ibleo,,2778.0,2778.0,True
+FRUIZIONE_2015_2016.pdf,2015,7,Scicli,Convento della Croce,180.0,386.0,566.0,True
+FRUIZIONE_2015_2016.pdf,2016,7,Scicli,Convento della Croce,2877.0,1811.0,4688.0,True
+FRUIZIONE_2015_2016.pdf,2015,7,Santa Croce Camarina,Museo archeologico di Camarina,2986.0,5556.0,8542.0,True
+FRUIZIONE_2015_2016.pdf,2016,7,Santa Croce Camarina,Museo archeologico di Camarina,3014.0,4004.0,7018.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Siracusa,Galleria regionale di Palazzo Bellomo,11729.0,11343.0,23072.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Siracusa,Galleria regionale di Palazzo Bellomo,12032.0,9152.0,21184.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Siracusa,"Museo archeologico ""Paolo Orsi""",31909.0,28307.0,60216.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Siracusa,"Museo archeologico ""Paolo Orsi""",26787.0,25440.0,60243.0,False
+FRUIZIONE_2015_2016.pdf,2015,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,374608.0,132517.0,507125.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,419755.0,150633.0,571520.0,False
+FRUIZIONE_2015_2016.pdf,2015,8,Siracusa,Castello Maniace,35687.0,11956.0,47643.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Siracusa,Castello Maniace,54289.0,20432.0,74721.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Lentini,Museo archeologico,,,0.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Lentini,Museo archeologico,,1806.0,1806.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Siracusa,Area archeologica Castello Eurialo,6518.0,4029.0,10547.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Siracusa,Area archeologica Castello Eurialo,2709.0,3322.0,6031.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,491.0,1030.0,1521.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,692.0,721.0,1413.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Palazzolo Acreide,Museo Palazzo Cappellani,,5035.0,5035.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Palazzolo Acreide,Museo Palazzo Cappellani,,9287.0,9287.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Palazzolo Acreide,Area archeologica del Teatro Antico,10612.0,4983.0,15595.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Palazzolo Acreide,Area archeologica del Teatro Antico,12743.0,6921.0,19664.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Palazzolo Acreide,Casa Museo A.Uccello,2189.0,4550.0,6739.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Palazzolo Acreide,Casa Museo A.Uccello,2879.0,2993.0,5872.0,True
+FRUIZIONE_2015_2016.pdf,2015,8,Noto,Area archeologica Villa del Tellaro,6798.0,23536.0,30334.0,True
+FRUIZIONE_2015_2016.pdf,2016,8,Noto,Area archeologica Villa del Tellaro,,35316.0,35316.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Calatafimi,Area archeologica di Segesta,222006.0,75924.0,297930.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Calatafimi,Area archeologica di Segesta,237719.0,81890.0,319609.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Castelvetrano,Area archeologica di Selinunte,165442.0,62546.0,227988.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Castelvetrano,Area archeologica di Selinunte,197594.0,69866.0,267460.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Favignana,Ex Stabilimento Florio,42581.0,12946.0,55527.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Favignana,Ex Stabilimento Florio,48406.0,15738.0,64144.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Marsala,Museo Baglio Anselmi e Area Archeologico Lilibeo,18897.0,30056.0,48953.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Marsala,Museo Baglio Anselmi e Area Archeologico Lilibeo,7680.0,13684.0,21364.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Campobello di Mazara,Cave di Cusa,4875.0,2730.0,7605.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Campobello di Mazara,Cave di Cusa,1612.0,1220.0,2832.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,23490.0,15872.0,39362.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,28729.0,18018.0,46747.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Trapani,"Museo Conte ""Agostino Pepoli""",10859.0,29000.0,39859.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Trapani,"Museo Conte ""Agostino Pepoli""",5108.0,15268.0,20376.0,True
+FRUIZIONE_2015_2016.pdf,2015,9,Partanna,Castello Grifeo,1809.0,3858.0,5667.0,True
+FRUIZIONE_2015_2016.pdf,2016,9,Partanna,Castello Grifeo,1529.0,4780.0,6309.0,True
+FRUIZIONE_2016_2017.pdf,2016,1,Agrigento,Museo archeologico,17389.0,28197.0,45586.0,True
+FRUIZIONE_2016_2017.pdf,2017,1,Agrigento,Museo archeologico,15889.0,27128.0,76983.0,False
+FRUIZIONE_2016_2017.pdf,2016,1,Agrigento,Parco archeologico della Valle dei Templi,473355.0,181183.0,654538.0,True
+FRUIZIONE_2016_2017.pdf,2017,1,Agrigento,Parco archeologico della Valle dei Templi,598237.0,259096.0,867833.0,False
+FRUIZIONE_2016_2017.pdf,2016,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",15436.0,28281.0,43717.0,True
+FRUIZIONE_2016_2017.pdf,2017,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",15188.0,22662.0,37850.0,True
+FRUIZIONE_2016_2017.pdf,2016,1,Cattolica Eraclea,Area archeologica e Antiquarium,15191.0,5628.0,20819.0,True
+FRUIZIONE_2016_2017.pdf,2017,1,Cattolica Eraclea,Area archeologica e Antiquarium,13288.0,5073.0,18361.0,True
+FRUIZIONE_2016_2017.pdf,2016,1,Sambuca di Sicilia,Monte Adranone,307.0,317.0,624.0,True
+FRUIZIONE_2016_2017.pdf,2017,1,Sambuca di Sicilia,Monte Adranone,25.0,899.0,924.0,True
+FRUIZIONE_2016_2017.pdf,2016,1,Sambuca di Sicilia,Palazzo Panitteri,558.0,2240.0,2798.0,True
+FRUIZIONE_2016_2017.pdf,2017,1,Sambuca di Sicilia,Palazzo Panitteri,13.0,4432.0,4445.0,True
+FRUIZIONE_2016_2017.pdf,2016,1,Sciacca,Monte Kronio,669.0,112.0,781.0,True
+FRUIZIONE_2016_2017.pdf,2017,1,Sciacca,Monte Kronio,447.0,6399.0,6846.0,True
+FRUIZIONE_2016_2017.pdf,2016,2,Caltanissetta,Museo archeologico,341.0,1907.0,2248.0,True
+FRUIZIONE_2016_2017.pdf,2017,2,Caltanissetta,Museo archeologico,325.0,2529.0,2854.0,True
+FRUIZIONE_2016_2017.pdf,2016,2,Gela,Museo archeologico e Aree archeologiche,2141.0,4346.0,6487.0,True
+FRUIZIONE_2016_2017.pdf,2017,2,Gela,Museo archeologico e Aree archeologiche,2206.0,6001.0,8207.0,True
+FRUIZIONE_2016_2017.pdf,2016,2,Caltanissetta,Complesso Minerario Trabia Tallarita,495.0,914.0,1409.0,True
+FRUIZIONE_2016_2017.pdf,2017,2,Caltanissetta,Complesso Minerario Trabia Tallarita,551.0,592.0,1143.0,True
+FRUIZIONE_2016_2017.pdf,2016,2,Marianopoli,Museo archeologico,,713.0,713.0,True
+FRUIZIONE_2016_2017.pdf,2017,2,Marianopoli,Museo archeologico,,1200.0,1200.0,True
+FRUIZIONE_2016_2017.pdf,2016,3,Adrano,Museo di Adrano,1184.0,1457.0,2641.0,True
+FRUIZIONE_2016_2017.pdf,2017,3,Adrano,Museo di Adrano,3623.0,6882.0,10505.0,True
+FRUIZIONE_2016_2017.pdf,2016,3,Caltagirone,Museo della Ceramica,7086.0,9236.0,16322.0,True
+FRUIZIONE_2016_2017.pdf,2017,3,Caltagirone,Museo della Ceramica,7141.0,8675.0,15816.0,True
+FRUIZIONE_2016_2017.pdf,2016,3,Catania,Teatro romano e Odeon,41127.0,32422.0,73549.0,True
+FRUIZIONE_2016_2017.pdf,2017,3,Catania,Teatro romano e Odeon,51253.0,39337.0,90590.0,True
+FRUIZIONE_2016_2017.pdf,2016,3,Catania,Casa Verga,1883.0,8113.0,9996.0,True
+FRUIZIONE_2016_2017.pdf,2017,3,Catania,Casa Verga,3402.0,10888.0,14290.0,True
+FRUIZIONE_2016_2017.pdf,2016,3,Catania,Chiesa Museo San Francesco Borgia,1104.0,7020.0,8124.0,True
+FRUIZIONE_2016_2017.pdf,2017,3,Catania,Chiesa Museo San Francesco Borgia,,27007.0,27007.0,True
+FRUIZIONE_2016_2017.pdf,2016,3,Mineo,Area archeologica di Palikè,,685.0,685.0,True
+FRUIZIONE_2016_2017.pdf,2017,3,Mineo,Area archeologica di Palikè,,627.0,627.0,True
+FRUIZIONE_2016_2017.pdf,2016,3,Aci Catena,Area archeologica di Santa Venera al Pozzo,,1900.0,1900.0,True
+FRUIZIONE_2016_2017.pdf,2017,3,Aci Catena,Area archeologica di Santa Venera al Pozzo,,2816.0,2816.0,True
+FRUIZIONE_2016_2017.pdf,2016,4,Aidone,Museo archeologico,6060.0,15730.0,21790.0,True
+FRUIZIONE_2016_2017.pdf,2017,4,Aidone,Museo archeologico,5278.0,16184.0,21462.0,True
+FRUIZIONE_2016_2017.pdf,2016,4,Aidone,Area archeologica di Morgantina,4826.0,14257.0,19083.0,True
+FRUIZIONE_2016_2017.pdf,2017,4,Aidone,Area archeologica di Morgantina,4984.0,12570.0,17554.0,True
+FRUIZIONE_2016_2017.pdf,2016,4,Piazza Armerina,Area archeologica della Villa Romana del Casale,256312.0,83192.0,339504.0,True
+FRUIZIONE_2016_2017.pdf,2017,4,Piazza Armerina,Area archeologica della Villa Romana del Casale,259122.0,85363.0,344485.0,True
+FRUIZIONE_2016_2017.pdf,2016,4,Centuripe,Museo archeologico di Centuripe,,2592.0,2592.0,True
+FRUIZIONE_2016_2017.pdf,2017,4,Centuripe,Museo archeologico di Centuripe,,3994.0,3994.0,True
+FRUIZIONE_2016_2017.pdf,2016,4,Enna,Museo archeologico di Palazzo Varisano,,10040.0,10040.0,True
+FRUIZIONE_2016_2017.pdf,2017,4,Enna,Museo archeologico di Palazzo Varisano,,11784.0,11784.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",24439.0,10022.0,34461.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",22606.0,9925.0,32531.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Messina,Museo regionale,7072.0,12180.0,19252.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Messina,Museo regionale,9509.0,23549.0,33058.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Messina,Museo Villa De Pasquale,,2895.0,2895.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Patti,Villa romana,1083.0,4695.0,5778.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Patti,Villa romana,1188.0,3715.0,4903.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Patti,Area archeologica e Antiquarium di Tindari,27165.0,17543.0,44708.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Patti,Area archeologica e Antiquarium di Tindari,24157.0,16687.0,40844.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Giardini Naxos,Museo archeologico e Area archeologica,13371.0,8119.0,21490.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Giardini Naxos,Museo archeologico e Area archeologica,11926.0,9101.0,21027.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Taormina,Teatro antico,588307.0,160276.0,748583.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Taormina,Teatro antico,640645.0,169260.0,809905.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Giardini Naxos,Museo naturalistico regionale dell'Isolabella e di Villa Caronia,39285.0,15313.0,54598.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Giardini Naxos,Museo naturalistico regionale dell'Isolabella e di Villa Caronia,54148.0,20088.0,74236.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Mistretta,Museo tradizioni silvo pastorali,,1640.0,1640.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Mistretta,Museo tradizioni silvo pastorali,,2873.0,2873.0,True
+FRUIZIONE_2016_2017.pdf,2016,5,Tusa,Area archeologica Halaesa arconidea,,2693.0,2693.0,True
+FRUIZIONE_2016_2017.pdf,2017,5,Tusa,Area archeologica Halaesa arconidea,,3171.0,3171.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,137552.0,52105.0,189657.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,154909.0,59345.0,214254.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Castello della Cuba,5977.0,6863.0,12840.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Castello della Cuba,5716.0,5621.0,11337.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Castello della Zisa,27048.0,25018.0,52066.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Castello della Zisa,33433.0,24992.0,58425.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Chiostro di S. Giovanni degli Eremiti,39800.0,27639.0,67439.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Chiostro di S. Giovanni degli Eremiti,49881.0,37621.0,87502.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Galleria regionale di Palazzo Abatellis,15344.0,36304.0,51648.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Galleria regionale di Palazzo Abatellis,15241.0,36820.0,52061.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Complesso Monumentale Albergo delle Povere,,6003.0,6003.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Complesso Monumentale Albergo delle Povere,,12267.0,12267.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,"Museo archeologico ""A. Salinas""",,60931.0,60931.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,"Museo archeologico ""A. Salinas""",,72719.0,72719.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Museo di Palazzo Mirto,14912.0,15227.0,30139.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Museo di Palazzo Mirto,13434.0,16514.0,29948.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",6262.0,19158.0,25420.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",5745.0,24205.0,29950.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Castello a Mare,374.0,731.0,1105.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Castello a Mare,842.0,1048.0,1890.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Palermo,Casina Cinese,,31652.0,31652.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Casina Cinese,,30525.0,30525.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Palermo,Castello Maredolce,,1681.0,1681.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Caccamo,Castello Medievale,16278.0,14250.0,30528.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Caccamo,Castello Medievale,18967.0,12816.0,31783.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,7141.0,4377.0,11518.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,7373.0,7751.0,15124.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,San Cipirrello,Monte Jato e Case D'alia,,2497.0,2497.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,San Cipirrello,Monte Jato e Case D'alia,,4590.0,4590.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1641.0,2852.0,4493.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1699.0,3169.0,4868.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Terrasini,Museo di storia naturale e mostra permanente del carretto siciliano,1598.0,6493.0,8091.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Terrasini,Museo di storia naturale e mostra permanente del carretto siciliano,1624.0,6780.0,8404.0,True
+FRUIZIONE_2016_2017.pdf,2016,6,Polizzi Generosa,Museo Civico,385.0,1699.0,2084.0,True
+FRUIZIONE_2016_2017.pdf,2017,6,Polizzi Generosa,Museo Civico,278.0,758.0,1036.0,True
+FRUIZIONE_2016_2017.pdf,2016,7,Modica,Area archeologica di Cava d'Ispica,9111.0,4810.0,13921.0,True
+FRUIZIONE_2016_2017.pdf,2017,7,Modica,Area archeologica di Cava d'Ispica,9681.0,4544.0,14225.0,True
+FRUIZIONE_2016_2017.pdf,2016,7,Ispica,Area archeologica Parco Forza,3126.0,3451.0,6577.0,True
+FRUIZIONE_2016_2017.pdf,2017,7,Ispica,Area archeologica Parco Forza,2489.0,4350.0,6839.0,True
+FRUIZIONE_2016_2017.pdf,2016,7,Ragusa,Museo archeologico Ibleo,,2778.0,2778.0,True
+FRUIZIONE_2016_2017.pdf,2017,7,Ragusa,Museo archeologico Ibleo,,2741.0,2741.0,True
+FRUIZIONE_2016_2017.pdf,2016,7,Santa Croce Camarina,Museo archeologico di Camarina,3014.0,4004.0,7018.0,True
+FRUIZIONE_2016_2017.pdf,2017,7,Santa Croce Camarina,Museo archeologico di Camarina,3298.0,3308.0,6606.0,True
+FRUIZIONE_2016_2017.pdf,2016,7,Scicli,Convento della Croce,2877.0,1811.0,4688.0,True
+FRUIZIONE_2016_2017.pdf,2017,7,Scicli,Convento della Croce,2045.0,732.0,2777.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Siracusa,Galleria regionale di Palazzo Bellomo,11777.0,9152.0,20929.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Siracusa,Galleria regionale di Palazzo Bellomo,13465.0,9461.0,22926.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Siracusa,"Museo archeologico ""Paolo Orsi""",21778.0,25440.0,47218.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Siracusa,"Museo archeologico ""Paolo Orsi""",21643.0,21642.0,43285.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,419755.0,150633.0,570388.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,476854.0,172565.0,649419.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Siracusa,Castello Maniace,54289.0,20432.0,74721.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Siracusa,Castello Maniace,75926.0,21660.0,97586.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Siracusa,Museo Palazzo Cappellani,,9287.0,9287.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Siracusa,Museo Palazzo Cappellani,,2715.0,2715.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Siracusa,Area archeologica Castello Eurialo,2709.0,3322.0,6031.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Siracusa,Area archeologica Castello Eurialo,1966.0,2377.0,4343.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,1129.0,1046.0,2175.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,697.0,809.0,1506.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Lentini,Museo archeologico,,1806.0,1806.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Lentini,Museo archeologico,,2897.0,2897.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Noto,Area archeologica Villa del Tellaro,,35316.0,35316.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Noto,Area archeologica Villa del Tellaro,,34228.0,34228.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Palazzolo Acreide,Area archeologica del Teatro Antico,12743.0,6921.0,19664.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Palazzolo Acreide,Area archeologica del Teatro Antico,12445.0,6509.0,18954.0,True
+FRUIZIONE_2016_2017.pdf,2016,8,Palazzolo Acreide,Casa Museo A. Uccello,2169.0,2993.0,5162.0,True
+FRUIZIONE_2016_2017.pdf,2017,8,Palazzolo Acreide,Casa Museo A. Uccello,1893.0,2120.0,4013.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Calatafimi,Area archeologica di Segesta,237719.0,81890.0,319609.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Calatafimi,Area archeologica di Segesta,237872.0,96757.0,334629.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Castelvetrano,Area archeologica di Selinunte,197594.0,69866.0,267460.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Castelvetrano,Area archeologica di Selinunte,181293.0,91442.0,272735.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Favignana,Ex Stabilimento Florio,48406.0,15738.0,64144.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Favignana,Ex Stabilimento Florio,47820.0,16368.0,64188.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",7680.0,13684.0,21364.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",14771.0,25485.0,40256.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Marsala,Cave di Cusa,3073.0,1777.0,4850.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Marsala,Cave di Cusa,2930.0,2835.0,5765.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,28729.0,18018.0,46747.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,25887.0,17619.0,43506.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Trapani,"Museo Conte ""Agostino Pepoli""",5108.0,15268.0,20376.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Trapani,"Museo Conte ""Agostino Pepoli""",4148.0,15405.0,19553.0,True
+FRUIZIONE_2016_2017.pdf,2016,9,Partanna,Castello Grifeo,1529.0,4780.0,6309.0,True
+FRUIZIONE_2016_2017.pdf,2017,9,Partanna,Castello Grifeo,1147.0,3462.0,4609.0,True
+FRUIZIONE_2017_2018.pdf,2017,1,Agrigento,Museo archeologico,15889.0,27128.0,43017.0,True
+FRUIZIONE_2017_2018.pdf,2018,1,Agrigento,Museo archeologico,17865.0,27968.0,45833.0,True
+FRUIZIONE_2017_2018.pdf,2017,1,Agrigento,Parco archeologico della Valle dei Templi,598237.0,259096.0,857333.0,True
+FRUIZIONE_2017_2018.pdf,2018,1,Agrigento,Parco archeologico della Valle dei Templi,650058.0,278894.0,928952.0,True
+FRUIZIONE_2017_2018.pdf,2017,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",15188.0,22662.0,37850.0,True
+FRUIZIONE_2017_2018.pdf,2018,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",17093.0,26995.0,44088.0,True
+FRUIZIONE_2017_2018.pdf,2017,1,Cattolica Eraclea,Area archeologica e Antiquarium,13288.0,5073.0,18361.0,True
+FRUIZIONE_2017_2018.pdf,2018,1,Cattolica Eraclea,Area archeologica e Antiquarium,11573.0,4445.0,16018.0,True
+FRUIZIONE_2017_2018.pdf,2017,1,Sambuca di Sicilia,Monte Adranone,25.0,899.0,924.0,True
+FRUIZIONE_2017_2018.pdf,2018,1,Sambuca di Sicilia,Monte Adranone,,721.0,721.0,True
+FRUIZIONE_2017_2018.pdf,2017,1,Sambuca di Sicilia,Palazzo Panitteri,13.0,4432.0,4445.0,True
+FRUIZIONE_2017_2018.pdf,2018,1,Sambuca di Sicilia,Palazzo Panitteri,,4582.0,4582.0,True
+FRUIZIONE_2017_2018.pdf,2017,1,Sciacca,Monte Kronio,85.0,6399.0,6484.0,True
+FRUIZIONE_2017_2018.pdf,2018,1,Sciacca,Monte Kronio,,6514.0,6514.0,True
+FRUIZIONE_2017_2018.pdf,2017,2,Caltanissetta,Museo archeologico,325.0,2529.0,2854.0,True
+FRUIZIONE_2017_2018.pdf,2018,2,Caltanissetta,Museo archeologico,430.0,1538.0,1968.0,True
+FRUIZIONE_2017_2018.pdf,2017,2,Gela,Museo archeologico e Aree archeologiche,2206.0,6001.0,8207.0,True
+FRUIZIONE_2017_2018.pdf,2018,2,Gela,Museo archeologico e Aree archeologiche,2469.0,6155.0,8624.0,True
+FRUIZIONE_2017_2018.pdf,2017,2,Caltanissetta,Complesso Minerario Trabia Tallarita,551.0,592.0,1143.0,True
+FRUIZIONE_2017_2018.pdf,2018,2,Caltanissetta,Complesso Minerario Trabia Tallarita,788.0,1398.0,2186.0,True
+FRUIZIONE_2017_2018.pdf,2017,2,Marianopoli,Museo archeologico,,1200.0,1200.0,True
+FRUIZIONE_2017_2018.pdf,2018,2,Marianopoli,Museo archeologico,,921.0,921.0,True
+FRUIZIONE_2017_2018.pdf,2017,3,Adrano,Museo di Adrano,3623.0,6882.0,10505.0,True
+FRUIZIONE_2017_2018.pdf,2018,3,Adrano,Museo di Adrano,3438.0,2977.0,6415.0,True
+FRUIZIONE_2017_2018.pdf,2017,3,Caltagirone,Museo della Ceramica,7141.0,8675.0,15816.0,True
+FRUIZIONE_2017_2018.pdf,2018,3,Caltagirone,Museo della Ceramica,7395.0,8074.0,15469.0,True
+FRUIZIONE_2017_2018.pdf,2017,3,Catania,Teatro romano e Odeon,51253.0,39337.0,90590.0,True
+FRUIZIONE_2017_2018.pdf,2018,3,Catania,Teatro romano e Odeon,59633.0,39896.0,99529.0,True
+FRUIZIONE_2017_2018.pdf,2017,3,Catania,Casa Verga,3402.0,10888.0,14290.0,True
+FRUIZIONE_2017_2018.pdf,2018,3,Catania,Casa Verga,3645.0,10461.0,14106.0,True
+FRUIZIONE_2017_2018.pdf,2017,3,Catania,Chiesa Museo San Francesco Borgia,,27007.0,27007.0,True
+FRUIZIONE_2017_2018.pdf,2018,3,Catania,Chiesa Museo San Francesco Borgia,,17000.0,17000.0,True
+FRUIZIONE_2017_2018.pdf,2017,3,Mineo,Area archeologica di Palikè,,627.0,627.0,True
+FRUIZIONE_2017_2018.pdf,2018,3,Mineo,Area archeologica di Palikè,,639.0,639.0,True
+FRUIZIONE_2017_2018.pdf,2017,3,Aci Catena,Area archeologica di Santa Venera al Pozzo,,2816.0,2816.0,True
+FRUIZIONE_2017_2018.pdf,2018,3,Aci Catena,Area archeologica di Santa Venera al Pozzo,,4005.0,4005.0,True
+FRUIZIONE_2017_2018.pdf,2017,4,Aidone,Museo archeologico,5278.0,16184.0,21462.0,True
+FRUIZIONE_2017_2018.pdf,2018,4,Aidone,Museo archeologico,4717.0,14182.0,18899.0,True
+FRUIZIONE_2017_2018.pdf,2017,4,Aidone,Area archeologica di Morgantina,4984.0,12570.0,17554.0,True
+FRUIZIONE_2017_2018.pdf,2018,4,Aidone,Area archeologica di Morgantina,4543.0,11330.0,15873.0,True
+FRUIZIONE_2017_2018.pdf,2017,4,Piazza Armerina,Area archeologica della Villa Romana del Casale,259122.0,85363.0,344485.0,True
+FRUIZIONE_2017_2018.pdf,2018,4,Piazza Armerina,Area archeologica della Villa Romana del Casale,267309.0,87632.0,354941.0,True
+FRUIZIONE_2017_2018.pdf,2017,4,Centuripe,Museo archeologico di Centuripe,,3994.0,3994.0,True
+FRUIZIONE_2017_2018.pdf,2018,4,Centuripe,Museo archeologico di Centuripe,,2741.0,2741.0,True
+FRUIZIONE_2017_2018.pdf,2017,4,Enna,Museo archeologico di Palazzo Varisano,,11784.0,11784.0,True
+FRUIZIONE_2017_2018.pdf,2018,4,Enna,Museo archeologico di Palazzo Varisano,,9383.0,9383.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",22606.0,9925.0,32531.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",23885.0,10759.0,34644.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Messina,Museo regionale,9509.0,23549.0,33058.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Messina,Museo regionale,8577.0,17485.0,26062.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Messina,Museo Villa De Pasquale,,2895.0,2895.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Messina,Museo Villa De Pasquale,,1185.0,1185.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Patti,Villa Romana,1188.0,3715.0,4903.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Patti,Villa Romana,1031.0,3473.0,4504.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Patti,Area archeologica e Antiquarium di Tindari,24157.0,16687.0,40844.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Patti,Area archeologica e Antiquarium di Tindari,26107.0,16538.0,42645.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Giardini Naxos,Museo archeologico e Area archeologica,11926.0,9101.0,21027.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Giardini Naxos,Museo archeologico e Area archeologica,13177.0,8242.0,21419.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Taormina,Teatro antico,640645.0,169260.0,809905.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Taormina,Teatro antico,709666.0,184927.0,894593.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Giardini Naxos,Museo naturalistico Isolabella e Villa Caronia,54148.0,20088.0,74236.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Giardini Naxos,Museo naturalistico Isolabella e Villa Caronia,58233.0,19423.0,77656.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Mistretta,Museo tradizioni silvo pastorali,,2873.0,2873.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Mistretta,Museo tradizioni silvo pastorali,,2185.0,2185.0,True
+FRUIZIONE_2017_2018.pdf,2017,5,Tusa,Area archeologica Halaesa arconidea,,3171.0,3171.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Tusa,Area archeologica Halaesa arconidea,,2723.0,2723.0,True
+FRUIZIONE_2017_2018.pdf,2018,5,Villafranca Tirrena,Castello di Bauso,,3444.0,3444.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,154909.0,59345.0,214254.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,196325.0,63975.0,260300.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Castello della Cuba,5716.0,5621.0,11337.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Castello della Cuba,5693.0,7747.0,13440.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Castello della Zisa,33433.0,24992.0,58425.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Castello della Zisa,38291.0,34327.0,72618.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Chiostro di S. Giovanni degli Eremiti,49881.0,37621.0,87502.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Chiostro di S. Giovanni degli Eremiti,49114.0,37939.0,87053.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Galleria regionale di Palazzo Abatellis,15241.0,36820.0,52061.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Galleria regionale di Palazzo Abatellis,20137.0,32786.0,52923.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Oratorio dei Bianchi,,12925.0,12925.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Complesso Monumentale Albergo delle Povere,,12267.0,12267.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Complesso Monumentale Albergo delle Povere,,16219.0,16219.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,"Museo archeologico ""A. Salinas""",,72719.0,72719.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,"Museo archeologico ""A. Salinas""",33727.0,35231.0,68958.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Museo di Palazzo Mirto,13434.0,16514.0,29948.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Museo di Palazzo Mirto,15689.0,14849.0,30538.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",5745.0,24205.0,29950.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",9748.0,20757.0,30505.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Castello a Mare,842.0,1048.0,1890.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Castello a Mare,1094.0,3031.0,4125.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Casina Cinese,,30525.0,30525.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Casina Cinese,,39968.0,39968.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Palermo,Castello Maredolce,,1681.0,1681.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Palermo,Castello Maredolce,,2366.0,2366.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Caccamo,Castello Medievale,18967.0,12816.0,31783.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Caccamo,Castello Medievale,18744.0,13816.0,32560.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Cefala Diana,Terme,,,0.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Cefala Diana,Terme,,4214.0,4214.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,7373.0,7751.0,15124.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,6617.0,6834.0,13451.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,San Cipirrello,Monte Jato e Case D'alia,,4590.0,4590.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,San Cipirrello,Monte Jato e Case D'alia,,4633.0,4633.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1699.0,3169.0,4868.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1604.0,3793.0,5397.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Terrasini,Museo Palazzo D'Aumale,1624.0,6780.0,8404.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Terrasini,Museo Palazzo D'Aumale,1444.0,9843.0,11287.0,True
+FRUIZIONE_2017_2018.pdf,2017,6,Polizzi Generosa,Museo Civico,278.0,758.0,1036.0,True
+FRUIZIONE_2017_2018.pdf,2018,6,Polizzi Generosa,Museo Civico,182.0,634.0,816.0,True
+FRUIZIONE_2017_2018.pdf,2017,7,Modica,Area archeologica di Cava d'Ispica,9681.0,4544.0,14225.0,True
+FRUIZIONE_2017_2018.pdf,2018,7,Modica,Area archeologica di Cava d'Ispica,9493.0,4437.0,13930.0,True
+FRUIZIONE_2017_2018.pdf,2017,7,Ispica,Area archeologica Parco Forza,2489.0,4350.0,6839.0,True
+FRUIZIONE_2017_2018.pdf,2018,7,Ispica,Area archeologica Parco Forza,2301.0,3158.0,5459.0,True
+FRUIZIONE_2017_2018.pdf,2017,7,Ragusa,Museo archeologico Ibleo,,2741.0,2741.0,True
+FRUIZIONE_2017_2018.pdf,2018,7,Ragusa,Museo archeologico Ibleo,,3934.0,3934.0,True
+FRUIZIONE_2017_2018.pdf,2017,7,Santa Croce Camarina,Museo archeologico di Camarina,3298.0,3308.0,6606.0,True
+FRUIZIONE_2017_2018.pdf,2018,7,Santa Croce Camarina,Museo archeologico di Camarina,2287.0,2500.0,4787.0,True
+FRUIZIONE_2017_2018.pdf,2017,7,Scicli,Convento della Croce,2045.0,732.0,2777.0,True
+FRUIZIONE_2017_2018.pdf,2018,7,Scicli,Convento della Croce,2393.0,930.0,3323.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Siracusa,Galleria regionale di Palazzo Bellomo,13465.0,9461.0,22926.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Siracusa,Galleria regionale di Palazzo Bellomo,13092.0,8099.0,21191.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Siracusa,"Museo archeologico ""Paolo Orsi""",21643.0,21642.0,43285.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Siracusa,"Museo archeologico ""Paolo Orsi""",19369.0,23101.0,42470.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,476854.0,172565.0,649419.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,511252.0,177711.0,688963.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Siracusa,Castello Maniace,75926.0,21660.0,97586.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Siracusa,Castello Maniace,63465.0,18468.0,81933.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Siracusa,Museo Palazzo Cappellani,,2715.0,2715.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Siracusa,Museo Palazzo Cappellani,,2701.0,2701.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Siracusa,Area archeologica Castello Eurialo,1966.0,2377.0,4343.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Siracusa,Area archeologica Castello Eurialo,722.0,633.0,1355.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,697.0,809.0,1506.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,780.0,492.0,1272.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Lentini,Museo archeologico,,2897.0,2897.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Lentini,Museo archeologico,,2300.0,2300.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Noto,Area archeologica Villa del Tellaro,,34228.0,34228.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Noto,Area archeologica Villa del Tellaro,,34387.0,34387.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Palazzolo Acreide,Area archeologica del Teatro Antico,12445.0,6509.0,18954.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Palazzolo Acreide,Area archeologica del Teatro Antico,13190.0,7333.0,20523.0,True
+FRUIZIONE_2017_2018.pdf,2017,8,Palazzolo Acreide,Casa Museo A. Uccello,1893.0,2120.0,4013.0,True
+FRUIZIONE_2017_2018.pdf,2018,8,Palazzolo Acreide,Casa Museo A. Uccello,1854.0,2098.0,3952.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Calatafimi,Area archeologica di Segesta,237872.0,96757.0,334629.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Calatafimi,Area archeologica di Segesta,222232.0,84823.0,307055.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Castelvetrano,Area archeologica di Selinunte,181293.0,91442.0,272735.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Castelvetrano,Area archeologica di Selinunte,168651.0,77784.0,246435.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Favignana,Ex Stabilimento Florio,48122.0,16599.0,64721.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Favignana,Ex Stabilimento Florio,40609.0,13283.0,53892.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",14771.0,25485.0,40256.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",14889.0,25172.0,40061.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Campobello di Mazara,Cave di Cusa,2930.0,2835.0,5765.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Campobello di Mazara,Cave di Cusa,2908.0,1491.0,4399.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,25887.0,17619.0,43506.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,28925.0,19040.0,47965.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Trapani,"Museo Conte ""Agostino Pepoli""",4148.0,15405.0,19553.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Trapani,"Museo Conte ""Agostino Pepoli""",4121.0,12079.0,16200.0,True
+FRUIZIONE_2017_2018.pdf,2017,9,Partanna,Castello Grifeo,1147.0,3462.0,4609.0,True
+FRUIZIONE_2017_2018.pdf,2018,9,Partanna,Castello Grifeo,1124.0,1309.0,2433.0,True
+FRUIZIONE_2018_2019.pdf,2018,1,Agrigento,Museo archeologico,17865.0,27968.0,45833.0,True
+FRUIZIONE_2018_2019.pdf,2019,1,Agrigento,Museo archeologico,20418.0,30357.0,50775.0,True
+FRUIZIONE_2018_2019.pdf,2018,1,Agrigento,Parco archeologico della Valle dei Templi,650058.0,278894.0,928952.0,True
+FRUIZIONE_2018_2019.pdf,2019,1,Agrigento,Parco archeologico della Valle dei Templi,661453.0,279111.0,940564.0,True
+FRUIZIONE_2018_2019.pdf,2018,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",17093.0,26995.0,44088.0,True
+FRUIZIONE_2018_2019.pdf,2019,1,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",17575.0,25143.0,42718.0,True
+FRUIZIONE_2018_2019.pdf,2018,1,Cattolica Eraclea,Area archeologica e Antiquarium,11573.0,4445.0,16018.0,True
+FRUIZIONE_2018_2019.pdf,2019,1,Cattolica Eraclea,Area archeologica e Antiquarium,10181.0,3792.0,13973.0,True
+FRUIZIONE_2018_2019.pdf,2018,1,Sambuca di Sicilia,Monte Adranone,0.0,721.0,721.0,True
+FRUIZIONE_2018_2019.pdf,2019,1,Sambuca di Sicilia,Monte Adranone,0.0,762.0,762.0,True
+FRUIZIONE_2018_2019.pdf,2018,1,Sambuca di Sicilia,Palazzo Panitteri,0.0,4582.0,4582.0,True
+FRUIZIONE_2018_2019.pdf,2019,1,Sambuca di Sicilia,Palazzo Panitteri,0.0,4547.0,4547.0,True
+FRUIZIONE_2018_2019.pdf,2018,1,Sciacca,Monte Kronio,0.0,6514.0,6514.0,True
+FRUIZIONE_2018_2019.pdf,2019,1,Sciacca,Monte Kronio,0.0,6554.0,6554.0,True
+FRUIZIONE_2018_2019.pdf,2018,2,Caltanissetta,Museo archeologico,430.0,1538.0,1968.0,True
+FRUIZIONE_2018_2019.pdf,2019,2,Caltanissetta,Museo archeologico,332.0,1455.0,1787.0,True
+FRUIZIONE_2018_2019.pdf,2018,2,Gela,Museo archeologico e Aree archeologiche,2469.0,6155.0,8624.0,True
+FRUIZIONE_2018_2019.pdf,2019,2,Gela,Museo archeologico e Aree archeologiche,667.0,2277.0,2944.0,True
+FRUIZIONE_2018_2019.pdf,2018,2,Caltanissetta,Complesso Minerario Trabia Tallarita,788.0,1398.0,2186.0,True
+FRUIZIONE_2018_2019.pdf,2019,2,Caltanissetta,Complesso Minerario Trabia Tallarita,597.0,1413.0,2010.0,True
+FRUIZIONE_2018_2019.pdf,2018,2,Marianopoli,Museo archeologico,0.0,921.0,921.0,True
+FRUIZIONE_2018_2019.pdf,2019,2,Marianopoli,Museo archeologico,,1252.0,1252.0,True
+FRUIZIONE_2018_2019.pdf,2018,3,Adrano,Museo di Adrano,3438.0,2977.0,6415.0,True
+FRUIZIONE_2018_2019.pdf,2019,3,Adrano,Museo di Adrano,2326.0,4045.0,6371.0,True
+FRUIZIONE_2018_2019.pdf,2018,3,Caltagirone,Museo della Ceramica,7395.0,8074.0,15469.0,True
+FRUIZIONE_2018_2019.pdf,2019,3,Caltagirone,Museo della Ceramica,7507.0,6208.0,13715.0,True
+FRUIZIONE_2018_2019.pdf,2018,3,Catania,Teatro romano e Odeon,59633.0,39896.0,99529.0,True
+FRUIZIONE_2018_2019.pdf,2019,3,Catania,Teatro romano e Odeon,62440.0,34978.0,97418.0,True
+FRUIZIONE_2018_2019.pdf,2018,3,Catania,Casa Verga,3645.0,10461.0,14106.0,True
+FRUIZIONE_2018_2019.pdf,2019,3,Catania,Casa Verga,2437.0,8741.0,11178.0,True
+FRUIZIONE_2018_2019.pdf,2018,3,Catania,Chiesa Museo San Francesco Borgia,0.0,17000.0,17000.0,True
+FRUIZIONE_2018_2019.pdf,2019,3,Catania,Chiesa Museo San Francesco Borgia,0.0,0.0,0.0,True
+FRUIZIONE_2018_2019.pdf,2018,3,Mineo,Area archeologica di Palikè,0.0,639.0,639.0,True
+FRUIZIONE_2018_2019.pdf,2019,3,Mineo,Area archeologica di Palikè,0.0,779.0,779.0,True
+FRUIZIONE_2018_2019.pdf,2018,3,Aci Catena,Area archeologica di Santa Venera al Pozzo,0.0,4005.0,4005.0,True
+FRUIZIONE_2018_2019.pdf,2019,3,Aci Catena,Area archeologica di Santa Venera al Pozzo,0.0,1105.0,1105.0,True
+FRUIZIONE_2018_2019.pdf,2018,4,Aidone,Museo archeologico,4717.0,14182.0,18899.0,True
+FRUIZIONE_2018_2019.pdf,2019,4,Aidone,Museo archeologico,4015.0,11804.0,15819.0,True
+FRUIZIONE_2018_2019.pdf,2018,4,Aidone,Area archeologica di Morgantina,4543.0,11330.0,15873.0,True
+FRUIZIONE_2018_2019.pdf,2019,4,Aidone,Area archeologica di Morgantina,3753.0,10477.0,14230.0,True
+FRUIZIONE_2018_2019.pdf,2018,4,Piazza Armerina,Area archeologica della Villa Romana del Casale,267309.0,87632.0,354941.0,True
+FRUIZIONE_2018_2019.pdf,2019,4,Piazza Armerina,Area archeologica della Villa Romana del Casale,243077.0,67473.0,310550.0,True
+FRUIZIONE_2018_2019.pdf,2018,4,Centuripe,Museo archeologico di Centuripe,0.0,2741.0,2741.0,True
+FRUIZIONE_2018_2019.pdf,2019,4,Centuripe,Museo archeologico di Centuripe,0.0,2745.0,2745.0,True
+FRUIZIONE_2018_2019.pdf,2018,4,Enna,Museo archeologico di Palazzo Varisano,0.0,9383.0,9383.0,True
+FRUIZIONE_2018_2019.pdf,2019,4,Enna,Museo archeologico di Palazzo Varisano,0.0,11360.0,11360.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",23885.0,10759.0,34644.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",22295.0,8860.0,31155.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Messina,Museo regionale,8577.0,17485.0,26062.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Messina,Museo regionale,7499.0,14606.0,22105.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Messina,Museo Villa De Pasquale,0.0,1185.0,1185.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Messina,Museo Villa De Pasquale,0.0,730.0,730.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Patti,Villa Romana,1031.0,3473.0,4504.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Patti,Villa Romana,1147.0,2236.0,3383.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Patti,Area archeologica e Antiquarium di Tindari,26107.0,16538.0,42645.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Patti,Area archeologica e Antiquarium di Tindari,21177.0,13223.0,34400.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Giardini Naxos,Museo archeologico e Area archeologica,13177.0,8242.0,21419.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Giardini Naxos,Museo archeologico e Area archeologica,11382.0,7754.0,19136.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Taormina,Teatro antico,709666.0,184927.0,894593.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Taormina,Teatro antico,768315.0,120038.0,888353.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Giardini Naxos,Museo naturalistico Isolabella e Villa Caronia,58233.0,19423.0,77656.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Giardini Naxos,Museo naturalistico Isolabella e Villa Caronia,65201.0,14495.0,79696.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Mistretta,Museo tradizioni silvo pastorali,0.0,2185.0,2185.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Mistretta,Museo tradizioni silvo pastorali,0.0,2155.0,2155.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Tusa,Area archeologica Halaesa arconidea,0.0,2723.0,2723.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Tusa,Area archeologica Halaesa arconidea,0.0,2998.0,2998.0,True
+FRUIZIONE_2018_2019.pdf,2018,5,Villafranca Tirrena,Castello di Bauso,0.0,3444.0,3444.0,True
+FRUIZIONE_2018_2019.pdf,2019,5,Villafranca Tirrena,Castello di Bauso,0.0,2634.0,2634.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,196325.0,63975.0,260300.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Monreale,Chiostro di S. Maria La Nuova - Duomo,215849.0,67007.0,282856.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Castello della Cuba,5693.0,7747.0,13440.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Castello della Cuba,4988.0,5700.0,10688.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Castello della Zisa,38291.0,34327.0,72618.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Castello della Zisa,36034.0,28319.0,64353.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Chiostro di S. Giovanni degli Eremiti,49114.0,37939.0,87053.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Chiostro di S. Giovanni degli Eremiti,38103.0,23646.0,61749.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Galleria regionale di Palazzo Abatellis,20137.0,32786.0,52923.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Galleria regionale di Palazzo Abatellis,12652.0,26428.0,39080.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Oratorio dei Bianchi,0.0,12925.0,12925.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Oratorio dei Bianchi,0.0,18249.0,18249.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Complesso Monumentale Albergo delle Povere,0.0,16219.0,16219.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Complesso Monumentale Albergo delle Povere,0.0,3646.0,3646.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,"Museo archeologico ""A. Salinas""",33727.0,35231.0,68958.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,"Museo archeologico ""A. Salinas""",30973.0,33404.0,64377.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Museo di Palazzo Mirto,15689.0,14849.0,30538.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Museo di Palazzo Mirto,12565.0,17761.0,30326.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",9748.0,20757.0,30505.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",20795.0,36210.0,57005.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Castello a Mare,1094.0,3031.0,4125.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Castello a Mare,1334.0,2104.0,3438.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Casina Cinese,0.0,39968.0,39968.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Casina Cinese,0.0,33477.0,33477.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Castello Maredolce,0.0,2366.0,2366.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Castello Maredolce,0.0,2924.0,2924.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Villino Florio,0.0,0.0,0.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Villino Florio,0.0,10756.0,10756.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Palermo,Palazzo Aiutamicristo,0.0,0.0,0.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Palermo,Palazzo Aiutamicristo,0.0,754.0,754.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Caccamo,Castello Medievale,18744.0,13816.0,32560.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Caccamo,Castello Medievale,18075.0,13846.0,31921.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Cefala Diana,Terme,0.0,4214.0,4214.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Cefala Diana,Terme,0.0,6434.0,6434.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,6617.0,6834.0,13451.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Santa Flavia,Area archeologica e Antiquarium di Solunto,5402.0,3283.0,8685.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,San Cipirrello,Monte Jato e Case d'Alia,0.0,4633.0,4633.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,San Cipirrello,Monte Jato e Case d'Alia,0.0,4426.0,4426.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1604.0,3793.0,5397.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Termini Imerese,Area archeologica e Antiquarium di Himera,1834.0,3077.0,4911.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Terrasini,Museo Palazzo D'Aumale,1444.0,9843.0,11287.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Terrasini,Museo Palazzo D'Aumale,1584.0,8302.0,9886.0,True
+FRUIZIONE_2018_2019.pdf,2018,6,Polizzi Generosa,Museo Civico,182.0,634.0,816.0,True
+FRUIZIONE_2018_2019.pdf,2019,6,Polizzi Generosa,Museo Civico,223.0,479.0,702.0,True
+FRUIZIONE_2018_2019.pdf,2018,7,Modica,Area archeologica di Cava d'Ispica,9493.0,4437.0,13930.0,True
+FRUIZIONE_2018_2019.pdf,2019,7,Modica,Area archeologica di Cava d'Ispica,9056.0,4051.0,13107.0,True
+FRUIZIONE_2018_2019.pdf,2018,7,Ispica,Area archeologica Parco Forza,2301.0,3158.0,5459.0,True
+FRUIZIONE_2018_2019.pdf,2019,7,Ispica,Area archeologica Parco Forza,42.0,78.0,120.0,True
+FRUIZIONE_2018_2019.pdf,2018,7,Ragusa,Museo archeologico Ibleo,0.0,3934.0,3934.0,True
+FRUIZIONE_2018_2019.pdf,2019,7,Ragusa,Museo archeologico Ibleo,0.0,4457.0,4457.0,True
+FRUIZIONE_2018_2019.pdf,2018,7,Santa Croce Camarina,Museo archeologico di Camarina,2287.0,2500.0,4787.0,True
+FRUIZIONE_2018_2019.pdf,2019,7,Santa Croce Camarina,Museo archeologico di Camarina,0.0,0.0,0.0,True
+FRUIZIONE_2018_2019.pdf,2018,7,Scicli,Convento della Croce,2393.0,930.0,3323.0,True
+FRUIZIONE_2018_2019.pdf,2019,7,Scicli,Convento della Croce,3840.0,1308.0,5148.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Siracusa,Galleria regionale di Palazzo Bellomo,13092.0,8099.0,21191.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Siracusa,Galleria regionale di Palazzo Bellomo,11609.0,7576.0,19185.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Siracusa,"Museo archeologico ""Paolo Orsi""",19369.0,23101.0,42470.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Siracusa,"Museo archeologico ""Paolo Orsi""",19918.0,23901.0,43819.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,511252.0,177711.0,688963.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,507596.0,177785.0,685381.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Siracusa,Castello Maniace,63465.0,18468.0,81933.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Siracusa,Castello Maniace,88823.0,32340.0,121163.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Siracusa,Museo Palazzo Cappellani,,2701.0,2701.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Siracusa,Museo Palazzo Cappellani,,3233.0,3233.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Siracusa,Area archeologica Castello Eurialo,722.0,633.0,1355.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Siracusa,Area archeologica Castello Eurialo,1273.0,1085.0,2358.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Siracusa,Ipogeo,0.0,0.0,0.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Siracusa,Ipogeo,456.0,511.0,967.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,780.0,492.0,1272.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,356.0,415.0,771.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Lentini,Museo archeologico,0.0,2300.0,2300.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Lentini,Museo archeologico,0.0,1746.0,1746.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Noto,Area archeologica Villa del Tellaro,0.0,34387.0,34387.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Noto,Area archeologica Villa del Tellaro,0.0,35222.0,35222.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Palazzolo Acreide,Area archeologica del Teatro Antico,13190.0,7333.0,20523.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Palazzolo Acreide,Area archeologica del Teatro Antico,12429.0,6705.0,19134.0,True
+FRUIZIONE_2018_2019.pdf,2018,8,Palazzolo Acreide,Casa Museo A. Uccello,1854.0,2098.0,3952.0,True
+FRUIZIONE_2018_2019.pdf,2019,8,Palazzolo Acreide,Casa Museo A. Uccello,1795.0,1899.0,3694.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Calatafimi,Area archeologica di Segesta,222232.0,84823.0,307055.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Calatafimi,Area archeologica di Segesta,202932.0,72654.0,275586.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Castelvetrano,Area archeologica di Selinunte,168651.0,77784.0,246435.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Castelvetrano,Area archeologica di Selinunte,163146.0,70166.0,233312.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Favignana,Ex Stabilimento Florio,40609.0,13283.0,53892.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Favignana,Ex Stabilimento Florio,40310.0,14974.0,55284.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",14889.0,25172.0,40061.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",14996.0,29664.0,44660.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Campobello di Mazara,Cave di Cusa,2908.0,1491.0,4399.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Campobello di Mazara,Cave di Cusa,319.0,1003.0,1322.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,28925.0,19040.0,47965.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,23333.0,18576.0,41909.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Trapani,"Museo Conte ""Agostino Pepoli""",4121.0,12079.0,16200.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Trapani,"Museo Conte ""Agostino Pepoli""",4794.0,15935.0,20729.0,True
+FRUIZIONE_2018_2019.pdf,2018,9,Partanna,Castello Grifeo,1124.0,1309.0,2433.0,True
+FRUIZIONE_2018_2019.pdf,2019,9,Partanna,Castello Grifeo,2484.0,5244.0,7728.0,True

@@ -1,0 +1,308 @@
+pdf,comune,sito,sito_id,somiglianza,metodo
+FRUIZIONE_2015_2016.pdf,Agrigento,Museo archeologico,museo_agrigento,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Agrigento,Parco archeologico della Valle dei Templi,valle_templi,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Agrigento,Monte Kronio,monte_kronio,1.0,alias
+FRUIZIONE_2015_2016.pdf,Agrigento,Palazzo Panitteri,palazzo_panitteri,1.0,alias
+FRUIZIONE_2015_2016.pdf,Agrigento,Monte Adranone,monte_adranone,1.0,alias
+FRUIZIONE_2015_2016.pdf,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",casa_pirandello,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Cattolica Eraclea,Area archeologica e Antiquarium di Eraclea Minoa,eraclea_minoa,0.78,nome simile
+FRUIZIONE_2015_2016.pdf,Caltanissetta,Complesso Minerario Trabia Tallarita,miniera_trabia,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Caltanissetta,Museo archeologico,museo_caltanissetta,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Gela,Museo archeologico e aree archeologiche,museo_gela,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Marianopoli,Museo archeologico,museo_marianopoli,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Caltagirone,Museo della Ceramica,museo_ceramica,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Catania,Casa Verga,casa_verga,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Catania,Teatro romano e Odeon,teatro_romano_catania,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Catania,Museo di Adrano,museo_adrano,1.0,alias
+FRUIZIONE_2015_2016.pdf,Catania,Chiesa S.Francesco Borgia,san_francesco_borgia,0.86,nome simile
+FRUIZIONE_2015_2016.pdf,Mineo,Area archeologica di Palikè,palike,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Acicatena,Area archeologica di Santa Venera al Pozzo,santa_venera_pozzo,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Enna,Museo archeologico di Centuripe,museo_centuripe,1.0,alias
+FRUIZIONE_2015_2016.pdf,Aidone,Museo archeologico,museo_aidone,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Aidone,Area archeologica di Morgantina,morgantina,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Enna,Museo archeologico di Palazzo Varisano,museo_enna,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Piazza Armerina,Area archeologica della Villa romana del Casale,villa_casale,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Lipari,"Museo archeologico eoliano ""Bernabò Brea""",museo_eoliano,0.99,nome simile
+FRUIZIONE_2015_2016.pdf,Messina,Museo regionale,museo_messina,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Patti,Villa romana,villa_patti,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Patti,Area archeologica e Antiquarium di Tindari,tindari,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Giardini Naxos,Parco archeologico e Area archeologica,naxos,0.89,nome simile
+FRUIZIONE_2015_2016.pdf,Taormina,Teatro antico,teatro_taormina,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Taormina,Museo naturalistico regionale dell'Isolabella e di Villa Caronia,isolabella,1.0,alias
+FRUIZIONE_2015_2016.pdf,Mistretta,Museo tradizioni silvo pastorali,museo_mistretta,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Tusa,Area archeologica Halaesa arconidea,halaesa,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Monreale,Chiostro di S. Maria La Nuova - Duomo,chiostro_monreale,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Castello della Cuba,cuba,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Castello della Zisa,zisa,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Chiostro di S. Giovanni degli Eremiti,san_giovanni_eremiti,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Galleria regionale di Palazzo Abatellis,palazzo_abatellis,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,"Museo archeologico ""A. Salinas""",museo_salinas,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Casina Cinese,casina_cinese,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Museo di Palazzo Mirto,palazzo_mirto,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",palazzo_riso,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Sancipirello,Area Archeologica Monte Jato e Case d'Alia,monte_iato,0.73,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Albero dei poveri,albergo_povere,1.0,alias
+FRUIZIONE_2015_2016.pdf,Caccamo,Castello Medievale,castello_caccamo,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palermo,Castello a mare,castello_a_mare,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Santa Flavia,Area archeologica e Antiquarium di Solunto,solunto,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Termini Imerese,Area archeologica e Antiquarium di Himera,himera,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Terrasini,Museo di storia naturale e mostra permanente del carretto siciliano,palazzo_aumale,1.0,alias
+FRUIZIONE_2015_2016.pdf,Polizzi Generosa,Museo Civico,museo_polizzi,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Modica,Area archeologica di Cava d'Ispica,cava_ispica,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Ispica,Area archeologica Parco Forza,parco_forza,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Ragusa,Museo archeologico Ibleo,museo_ibleo,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Scicli,Convento della Croce,convento_croce,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Santa Croce Camarina,Museo archeologico di Camarina,kamarina,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Siracusa,Galleria regionale di Palazzo Bellomo,palazzo_bellomo,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Siracusa,"Museo archeologico ""Paolo Orsi""",museo_paolo_orsi,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,neapolis,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Siracusa,Castello Maniace,castello_maniace,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Lentini,Museo archeologico,museo_lentini,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Siracusa,Area archeologica Castello Eurialo,castello_eurialo,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,megara_hyblaea,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palazzolo Acreide,Museo Palazzo Cappellani,palazzo_cappellani,1.0,alias
+FRUIZIONE_2015_2016.pdf,Palazzolo Acreide,Area archeologica del Teatro Antico,akrai,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Palazzolo Acreide,Casa Museo A.Uccello,casa_uccello,0.98,nome simile
+FRUIZIONE_2015_2016.pdf,Noto,Area archeologica Villa del Tellaro,villa_tellaro,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Calatafimi,Area archeologica di Segesta,segesta,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Castelvetrano,Area archeologica di Selinunte,selinunte,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Favignana,Ex Stabilimento Florio,tonnara_favignana,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Marsala,Museo Baglio Anselmi e Area Archeologico Lilibeo,museo_lilibeo,0.71,nome simile
+FRUIZIONE_2015_2016.pdf,Campobello di Mazara,Cave di Cusa,cave_cusa,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,museo_satiro,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Trapani,"Museo Conte ""Agostino Pepoli""",museo_pepoli,1.0,nome simile
+FRUIZIONE_2015_2016.pdf,Partanna,Castello Grifeo,castello_grifeo,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Agrigento,Museo archeologico,museo_agrigento,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Agrigento,Parco archeologico della Valle dei Templi,valle_templi,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",casa_pirandello,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Cattolica Eraclea,Area archeologica e Antiquarium,eraclea_minoa,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Sambuca di Sicilia,Monte Adranone,monte_adranone,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Sambuca di Sicilia,Palazzo Panitteri,palazzo_panitteri,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Sciacca,Monte Kronio,monte_kronio,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Caltanissetta,Museo archeologico,museo_caltanissetta,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Gela,Museo archeologico e Aree archeologiche,museo_gela,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Caltanissetta,Complesso Minerario Trabia Tallarita,miniera_trabia,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Marianopoli,Museo archeologico,museo_marianopoli,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Adrano,Museo di Adrano,museo_adrano,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Caltagirone,Museo della Ceramica,museo_ceramica,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Catania,Teatro romano e Odeon,teatro_romano_catania,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Catania,Casa Verga,casa_verga,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Catania,Chiesa Museo San Francesco Borgia,san_francesco_borgia,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Mineo,Area archeologica di Palikè,palike,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Aci Catena,Area archeologica di Santa Venera al Pozzo,santa_venera_pozzo,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Aidone,Museo archeologico,museo_aidone,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Aidone,Area archeologica di Morgantina,morgantina,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Piazza Armerina,Area archeologica della Villa Romana del Casale,villa_casale,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Centuripe,Museo archeologico di Centuripe,museo_centuripe,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Enna,Museo archeologico di Palazzo Varisano,museo_enna,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",museo_eoliano,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Messina,Museo regionale,museo_messina,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Messina,Museo Villa De Pasquale,villa_de_pasquale,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Patti,Villa romana,villa_patti,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Patti,Area archeologica e Antiquarium di Tindari,tindari,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Giardini Naxos,Museo archeologico e Area archeologica,naxos,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Taormina,Teatro antico,teatro_taormina,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Giardini Naxos,Museo naturalistico regionale dell'Isolabella e di Villa Caronia,isolabella,0.84,nome simile
+FRUIZIONE_2016_2017.pdf,Mistretta,Museo tradizioni silvo pastorali,museo_mistretta,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Tusa,Area archeologica Halaesa arconidea,halaesa,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Monreale,Chiostro di S. Maria La Nuova - Duomo,chiostro_monreale,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Castello della Cuba,cuba,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Castello della Zisa,zisa,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Chiostro di S. Giovanni degli Eremiti,san_giovanni_eremiti,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Galleria regionale di Palazzo Abatellis,palazzo_abatellis,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Complesso Monumentale Albergo delle Povere,albergo_povere,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,"Museo archeologico ""A. Salinas""",museo_salinas,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Museo di Palazzo Mirto,palazzo_mirto,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",palazzo_riso,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Castello a Mare,castello_a_mare,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Casina Cinese,casina_cinese,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palermo,Castello Maredolce,maredolce,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Caccamo,Castello Medievale,castello_caccamo,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Santa Flavia,Area archeologica e Antiquarium di Solunto,solunto,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,San Cipirrello,Monte Jato e Case D'alia,monte_iato,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Termini Imerese,Area archeologica e Antiquarium di Himera,himera,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Terrasini,Museo di storia naturale e mostra permanente del carretto siciliano,palazzo_aumale,1.0,alias
+FRUIZIONE_2016_2017.pdf,Polizzi Generosa,Museo Civico,museo_polizzi,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Modica,Area archeologica di Cava d'Ispica,cava_ispica,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Ispica,Area archeologica Parco Forza,parco_forza,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Ragusa,Museo archeologico Ibleo,museo_ibleo,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Santa Croce Camarina,Museo archeologico di Camarina,kamarina,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Scicli,Convento della Croce,convento_croce,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Siracusa,Galleria regionale di Palazzo Bellomo,palazzo_bellomo,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Siracusa,"Museo archeologico ""Paolo Orsi""",museo_paolo_orsi,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,neapolis,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Siracusa,Castello Maniace,castello_maniace,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Siracusa,Museo Palazzo Cappellani,palazzo_cappellani,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Siracusa,Area archeologica Castello Eurialo,castello_eurialo,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,megara_hyblaea,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Lentini,Museo archeologico,museo_lentini,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Noto,Area archeologica Villa del Tellaro,villa_tellaro,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palazzolo Acreide,Area archeologica del Teatro Antico,akrai,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Palazzolo Acreide,Casa Museo A. Uccello,casa_uccello,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Calatafimi,Area archeologica di Segesta,segesta,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Castelvetrano,Area archeologica di Selinunte,selinunte,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Favignana,Ex Stabilimento Florio,tonnara_favignana,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",museo_lilibeo,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Marsala,Cave di Cusa,cave_cusa,1.0,alias
+FRUIZIONE_2016_2017.pdf,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,museo_satiro,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Trapani,"Museo Conte ""Agostino Pepoli""",museo_pepoli,1.0,nome simile
+FRUIZIONE_2016_2017.pdf,Partanna,Castello Grifeo,castello_grifeo,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Agrigento,Museo archeologico,museo_agrigento,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Agrigento,Parco archeologico della Valle dei Templi,valle_templi,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",casa_pirandello,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Cattolica Eraclea,Area archeologica e Antiquarium,eraclea_minoa,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Sambuca di Sicilia,Monte Adranone,monte_adranone,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Sambuca di Sicilia,Palazzo Panitteri,palazzo_panitteri,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Sciacca,Monte Kronio,monte_kronio,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Caltanissetta,Museo archeologico,museo_caltanissetta,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Gela,Museo archeologico e Aree archeologiche,museo_gela,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Caltanissetta,Complesso Minerario Trabia Tallarita,miniera_trabia,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Marianopoli,Museo archeologico,museo_marianopoli,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Adrano,Museo di Adrano,museo_adrano,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Caltagirone,Museo della Ceramica,museo_ceramica,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Catania,Teatro romano e Odeon,teatro_romano_catania,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Catania,Casa Verga,casa_verga,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Catania,Chiesa Museo San Francesco Borgia,san_francesco_borgia,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Mineo,Area archeologica di Palikè,palike,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Aci Catena,Area archeologica di Santa Venera al Pozzo,santa_venera_pozzo,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Aidone,Museo archeologico,museo_aidone,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Aidone,Area archeologica di Morgantina,morgantina,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Piazza Armerina,Area archeologica della Villa Romana del Casale,villa_casale,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Centuripe,Museo archeologico di Centuripe,museo_centuripe,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Enna,Museo archeologico di Palazzo Varisano,museo_enna,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",museo_eoliano,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Messina,Museo regionale,museo_messina,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Messina,Museo Villa De Pasquale,villa_de_pasquale,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Patti,Villa Romana,villa_patti,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Patti,Area archeologica e Antiquarium di Tindari,tindari,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Giardini Naxos,Museo archeologico e Area archeologica,naxos,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Taormina,Teatro antico,teatro_taormina,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Giardini Naxos,Museo naturalistico Isolabella e Villa Caronia,isolabella,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Mistretta,Museo tradizioni silvo pastorali,museo_mistretta,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Tusa,Area archeologica Halaesa arconidea,halaesa,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Villafranca Tirrena,Castello di Bauso,castello_bauso,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Monreale,Chiostro di S. Maria La Nuova - Duomo,chiostro_monreale,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Castello della Cuba,cuba,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Castello della Zisa,zisa,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Chiostro di S. Giovanni degli Eremiti,san_giovanni_eremiti,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Galleria regionale di Palazzo Abatellis,palazzo_abatellis,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Oratorio dei Bianchi,oratorio_bianchi,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Complesso Monumentale Albergo delle Povere,albergo_povere,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,"Museo archeologico ""A. Salinas""",museo_salinas,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Museo di Palazzo Mirto,palazzo_mirto,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",palazzo_riso,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Castello a Mare,castello_a_mare,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Casina Cinese,casina_cinese,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palermo,Castello Maredolce,maredolce,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Caccamo,Castello Medievale,castello_caccamo,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Cefala Diana,Terme,terme_cefala,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Santa Flavia,Area archeologica e Antiquarium di Solunto,solunto,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,San Cipirrello,Monte Jato e Case D'alia,monte_iato,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Termini Imerese,Area archeologica e Antiquarium di Himera,himera,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Terrasini,Museo Palazzo D'Aumale,palazzo_aumale,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Polizzi Generosa,Museo Civico,museo_polizzi,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Modica,Area archeologica di Cava d'Ispica,cava_ispica,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Ispica,Area archeologica Parco Forza,parco_forza,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Ragusa,Museo archeologico Ibleo,museo_ibleo,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Santa Croce Camarina,Museo archeologico di Camarina,kamarina,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Scicli,Convento della Croce,convento_croce,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Siracusa,Galleria regionale di Palazzo Bellomo,palazzo_bellomo,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Siracusa,"Museo archeologico ""Paolo Orsi""",museo_paolo_orsi,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,neapolis,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Siracusa,Castello Maniace,castello_maniace,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Siracusa,Museo Palazzo Cappellani,palazzo_cappellani,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Siracusa,Area archeologica Castello Eurialo,castello_eurialo,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,megara_hyblaea,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Lentini,Museo archeologico,museo_lentini,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Noto,Area archeologica Villa del Tellaro,villa_tellaro,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palazzolo Acreide,Area archeologica del Teatro Antico,akrai,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Palazzolo Acreide,Casa Museo A. Uccello,casa_uccello,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Calatafimi,Area archeologica di Segesta,segesta,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Castelvetrano,Area archeologica di Selinunte,selinunte,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Favignana,Ex Stabilimento Florio,tonnara_favignana,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",museo_lilibeo,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Campobello di Mazara,Cave di Cusa,cave_cusa,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,museo_satiro,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Trapani,"Museo Conte ""Agostino Pepoli""",museo_pepoli,1.0,nome simile
+FRUIZIONE_2017_2018.pdf,Partanna,Castello Grifeo,castello_grifeo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Agrigento,Museo archeologico,museo_agrigento,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Agrigento,Parco archeologico della Valle dei Templi,valle_templi,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Agrigento,"Biblioteca Museo ""Luigi Pirandello""",casa_pirandello,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Cattolica Eraclea,Area archeologica e Antiquarium,eraclea_minoa,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Sambuca di Sicilia,Monte Adranone,monte_adranone,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Sambuca di Sicilia,Palazzo Panitteri,palazzo_panitteri,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Sciacca,Monte Kronio,monte_kronio,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Caltanissetta,Museo archeologico,museo_caltanissetta,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Gela,Museo archeologico e Aree archeologiche,museo_gela,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Caltanissetta,Complesso Minerario Trabia Tallarita,miniera_trabia,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Marianopoli,Museo archeologico,museo_marianopoli,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Adrano,Museo di Adrano,museo_adrano,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Caltagirone,Museo della Ceramica,museo_ceramica,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Catania,Teatro romano e Odeon,teatro_romano_catania,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Catania,Casa Verga,casa_verga,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Catania,Chiesa Museo San Francesco Borgia,san_francesco_borgia,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Mineo,Area archeologica di Palikè,palike,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Aci Catena,Area archeologica di Santa Venera al Pozzo,santa_venera_pozzo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Aidone,Museo archeologico,museo_aidone,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Aidone,Area archeologica di Morgantina,morgantina,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Piazza Armerina,Area archeologica della Villa Romana del Casale,villa_casale,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Centuripe,Museo archeologico di Centuripe,museo_centuripe,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Enna,Museo archeologico di Palazzo Varisano,museo_enna,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Lipari,"Museo archeologico eoliano ""Bernabo' Brea""",museo_eoliano,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Messina,Museo regionale,museo_messina,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Messina,Museo Villa De Pasquale,villa_de_pasquale,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Patti,Villa Romana,villa_patti,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Patti,Area archeologica e Antiquarium di Tindari,tindari,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Giardini Naxos,Museo archeologico e Area archeologica,naxos,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Taormina,Teatro antico,teatro_taormina,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Giardini Naxos,Museo naturalistico Isolabella e Villa Caronia,isolabella,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Mistretta,Museo tradizioni silvo pastorali,museo_mistretta,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Tusa,Area archeologica Halaesa arconidea,halaesa,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Villafranca Tirrena,Castello di Bauso,castello_bauso,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Monreale,Chiostro di S. Maria La Nuova - Duomo,chiostro_monreale,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Castello della Cuba,cuba,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Castello della Zisa,zisa,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Chiostro di S. Giovanni degli Eremiti,san_giovanni_eremiti,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Galleria regionale di Palazzo Abatellis,palazzo_abatellis,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Oratorio dei Bianchi,oratorio_bianchi,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Complesso Monumentale Albergo delle Povere,albergo_povere,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,"Museo archeologico ""A. Salinas""",museo_salinas,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Museo di Palazzo Mirto,palazzo_mirto,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,"Museo d'Arte moderna e contemporanea ""Palazzo Riso""",palazzo_riso,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Castello a Mare,castello_a_mare,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Casina Cinese,casina_cinese,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Castello Maredolce,maredolce,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Villino Florio,villino_florio,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palermo,Palazzo Aiutamicristo,palazzo_aiutamicristo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Caccamo,Castello Medievale,castello_caccamo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Cefala Diana,Terme,terme_cefala,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Santa Flavia,Area archeologica e Antiquarium di Solunto,solunto,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,San Cipirrello,Monte Jato e Case d'Alia,monte_iato,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Termini Imerese,Area archeologica e Antiquarium di Himera,himera,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Terrasini,Museo Palazzo D'Aumale,palazzo_aumale,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Polizzi Generosa,Museo Civico,museo_polizzi,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Modica,Area archeologica di Cava d'Ispica,cava_ispica,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Ispica,Area archeologica Parco Forza,parco_forza,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Ragusa,Museo archeologico Ibleo,museo_ibleo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Santa Croce Camarina,Museo archeologico di Camarina,kamarina,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Scicli,Convento della Croce,convento_croce,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Siracusa,Galleria regionale di Palazzo Bellomo,palazzo_bellomo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Siracusa,"Museo archeologico ""Paolo Orsi""",museo_paolo_orsi,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Siracusa,Area archeologica della Neapolis e Orecchio di Dionisio,neapolis,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Siracusa,Castello Maniace,castello_maniace,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Siracusa,Museo Palazzo Cappellani,palazzo_cappellani,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Siracusa,Area archeologica Castello Eurialo,castello_eurialo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Siracusa,Ipogeo,ipogeo_siracusa,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Augusta,Area archeologica e Antiquarium di Megara Hyblaea,megara_hyblaea,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Lentini,Museo archeologico,museo_lentini,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Noto,Area archeologica Villa del Tellaro,villa_tellaro,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palazzolo Acreide,Area archeologica del Teatro Antico,akrai,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Palazzolo Acreide,Casa Museo A. Uccello,casa_uccello,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Calatafimi,Area archeologica di Segesta,segesta,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Castelvetrano,Area archeologica di Selinunte,selinunte,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Favignana,Ex Stabilimento Florio,tonnara_favignana,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Marsala,"Museo archeologico ""Baglio Anselmi"" e Parco Lilibeo",museo_lilibeo,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Campobello di Mazara,Cave di Cusa,cave_cusa,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Mazara del Vallo,Museo del Satiro - Chiesa di S. Egidio,museo_satiro,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Trapani,"Museo Conte ""Agostino Pepoli""",museo_pepoli,1.0,nome simile
+FRUIZIONE_2018_2019.pdf,Partanna,Castello Grifeo,castello_grifeo,1.0,nome simile
